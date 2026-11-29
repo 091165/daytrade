@@ -1,0 +1,1309 @@
+{
+  "date": "2026-11-30",
+  "reconstructed": false,
+  "market": {
+    "timestamp": "2026-11-30T07:41:11.492888+09:00",
+    "nikkei": {
+      "prev_close": 58711.109375,
+      "change_pct": 2.1077685577608696,
+      "week_is_positive": true,
+      "month_is_positive": false
+    },
+    "nikkei_futures": {
+      "price": 59000.0
+    },
+    "etf_1570": {
+      "prev_close": 53500.0
+    },
+    "us_markets": {
+      "nasdaq_change_pct": 2.305197198062592,
+      "dow_change_pct": 1.1796679882632555,
+      "sox_change_pct": 4.6935175361698445,
+      "sp500_change_pct": 1.5970202713969872,
+      "vix_change_pct": -11.156715881481905
+    },
+    "index_deviation": {
+      "ナスダック": {
+        "dev": -3.2548069141732583,
+        "z": -1.0573550759726387,
+        "date": "2026-11-27"
+      },
+      "SOX": {
+        "dev": -8.572236508261287,
+        "z": -1.2604237456539096,
+        "date": "2026-11-27"
+      },
+      "日経平均": {
+        "dev": -3.084063945594806,
+        "z": -0.8838624669933867,
+        "date": "2026-11-27"
+      }
+    },
+    "fx_commodities": {
+      "usdjpy_price": 159.468994140625,
+      "usdjpy_change_pct": 0.1356019558103272,
+      "gold_price": 3668.5,
+      "gold_change_pct": 3.7530388975433038,
+      "oil_price": 83.08000183105469,
+      "oil_change_pct": -0.7170153823290337
+    },
+    "us_sector_changes": {
+      "ADBE": 0.841812240546358,
+      "AMAT": 3.4899466947592828,
+      "AMD": 4.558778863944579,
+      "ARM": 6.216338856043313,
+      "BA": 1.6471201203267727,
+      "CAT": 3.319904304275667,
+      "CL": 0.10033962517213002,
+      "COHR": 14.06799046907068,
+      "COP": 1.3183222655696047,
+      "CRM": 0.5070736605424342,
+      "CVX": 0.7110689839773032,
+      "DE": 2.062333515385717,
+      "FDX": 0.8838705699763194,
+      "GLW": 4.828415872337644,
+      "HON": 1.5015502142941228,
+      "INTU": 0.08096614887191933,
+      "KLAC": 4.962745017556136,
+      "KO": -0.19468677030572978,
+      "LITE": 7.983973180287385,
+      "LMT": 1.1080726848420763,
+      "LRCX": 4.151131378087003,
+      "MCD": -0.31040736607143016,
+      "MSFT": 0.5960062603611149,
+      "NOC": 1.021967451795569,
+      "NOW": 0.6944437545759019,
+      "NVDA": 0.7970545325399092,
+      "ORCL": 3.128610017260147,
+      "PG": -0.2135860568682535,
+      "QQQ": 2.691148510986907,
+      "RTX": 1.1672324061552164,
+      "SOXX": 4.758558999487028,
+      "STX": 7.903376484891522,
+      "T": 1.0448401318785994,
+      "TMUS": 2.3699262805451093,
+      "UPS": 1.040635166423054,
+      "VRT": 3.080124443142629,
+      "VZ": 0.5499199300832425,
+      "WDC": 7.215992755981926,
+      "XOM": 1.3284354886147431
+    }
+  },
+  "warnings": [
+    {
+      "type": "month_end",
+      "severity": "medium",
+      "label": "🗓️ 月末 × 月足陰線 = ショートカバー買い警戒",
+      "message": "今月の日経は陰線。月末にショートカバーの買いが入りやすい。今朝の現対は今の向きと逆（記事では反転は弱まるとされる）。",
+      "action": "ショートポジの翌月持ち越しは注意。月末大引けからの買い戻しで巻き込まれる懸念。",
+      "evidence": "検証（時間外が逆向きの日・41回）：寄り→引けで今の向きと逆に動いた日 51%・平均 +0.06%"
+    }
+  ],
+  "market_context": {
+    "items": [
+      {
+        "name": "ドル円",
+        "symbol": "USD/JPY",
+        "current": 159.468994140625,
+        "change_pct": 0.1356019558103272,
+        "direction": "flat",
+        "interpretation": "変動なし"
+      },
+      {
+        "name": "ゴールド",
+        "symbol": "XAU/USD",
+        "current": 3668.5,
+        "change_pct": 3.7530388975433038,
+        "direction": "up",
+        "interpretation": "ゴールド上昇 → インフレ懸念 or リスクオフ。住友金属鉱山等の金鉱株に追い風"
+      },
+      {
+        "name": "WTI原油",
+        "symbol": "CL",
+        "current": 83.08000183105469,
+        "change_pct": -0.7170153823290337,
+        "direction": "down",
+        "interpretation": "原油小幅下落"
+      }
+    ],
+    "combined_note": null
+  },
+  "direction": {
+    "verdict": "buy_bias",
+    "verdict_label": "買いポジ主体",
+    "confidence": "high",
+    "us_indices": [
+      {
+        "name": "ナスダック",
+        "change_pct": 2.305197198062592,
+        "direction": "bullish"
+      },
+      {
+        "name": "ダウ",
+        "change_pct": 1.1796679882632555,
+        "direction": "bullish"
+      },
+      {
+        "name": "SOX",
+        "change_pct": 4.6935175361698445,
+        "direction": "bullish"
+      }
+    ],
+    "us_consensus_direction": "bullish",
+    "futures_diff": 288.890625,
+    "futures_aligned": true,
+    "reasons": [
+      "米指数が揃って上げ（ナスダック, ダウ, SOX）",
+      "日経先物が米に追随（現対+289円）",
+      "→ 米日連動の上昇相場として買い目線"
+    ]
+  },
+  "direction_v2_reference": {
+    "verdict": "buy_bias",
+    "us_direction": "bullish",
+    "usdjpy_direction": "neutral",
+    "agreement_count": 5,
+    "agreement_direction": "bullish",
+    "sp500_change_pct": 1.5970202713969872,
+    "usdjpy_change_pct": 0.1356019558103272,
+    "evidence": "検証（2022-12-16〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）"
+  },
+  "kiriban": {
+    "kiriban_bands": {
+      "prev_close": 58711.109375,
+      "bands": {
+        "-1500": 57211.109375,
+        "-1000": 57711.109375,
+        "-500": 58211.109375,
+        "+500": 59211.109375,
+        "+1000": 59711.109375,
+        "+1500": 60211.109375
+      }
+    },
+    "sayatori_signal": {
+      "futures_price": 59000.0,
+      "spot_price": 58711.109375,
+      "diff": 288.890625,
+      "abs_diff": 288.890625,
+      "direction": "neutral",
+      "threshold": 1000,
+      "rationale": "現対+289円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
+    },
+    "round_number_levels": {
+      "current_price": 58711.109375,
+      "resistance": 59000.0,
+      "support": 58000.0,
+      "step": 1000
+    },
+    "high_volatility": false,
+    "kiriban_effective": false
+  },
+  "sectors": [
+    {
+      "sector_name": "ストレージ半導体",
+      "us_label": "サンディスク等ストレージ",
+      "us_avg_change_pct": 7.559684620436724,
+      "direction": "bullish",
+      "signal_strength": "strong",
+      "jp_stocks": [
+        "キオクシア"
+      ],
+      "correlation_strength": "high",
+      "note": "キオクシアはサンディスクの動きに強く連動。半導体カルテットとは別扱いが鉄則",
+      "rationale": "米サンディスク等ストレージが平均+7.56%。キオクシア等は買い目線で想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.48556970830964175,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "半導体",
+      "us_label": "SOX指数（半導体）",
+      "us_avg_change_pct": 3.591931297377382,
+      "direction": "bullish",
+      "signal_strength": "strong",
+      "jp_stocks": [
+        "東京エレクトロン",
+        "アドバンテスト",
+        "ディスコ",
+        "レーザーテック"
+      ],
+      "correlation_strength": "high",
+      "note": "SOX指数との連動が最も強いグループ（半導体カルテット）",
+      "rationale": "米SOX指数（半導体）が平均+3.59%。東京エレクトロン・アドバンテスト・ディスコ等は買い目線で想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.5140371409185529,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "建機",
+      "us_label": "キャタピラー・ディアー",
+      "us_avg_change_pct": 2.691118909830692,
+      "direction": "bullish",
+      "signal_strength": "strong",
+      "jp_stocks": [
+        "コマツ",
+        "日立建機",
+        "クボタ"
+      ],
+      "correlation_strength": "high",
+      "note": "CAT・DEの動きから翌朝のコマツ方向が読みやすい",
+      "rationale": "米キャタピラー・ディアーが平均+2.69%。コマツ・日立建機・クボタ等は買い目線で想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.4576596228312437,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "電線（CAT連動系）",
+      "us_label": "キャタピラー・ディアー",
+      "us_avg_change_pct": 2.691118909830692,
+      "direction": "bullish",
+      "signal_strength": "strong",
+      "jp_stocks": [
+        "フジクラ",
+        "住友電工",
+        "古河電工"
+      ],
+      "correlation_strength": "medium",
+      "note": "インフラ投資テーマでCAT・DEと一緒に動く傾向。PDFでは「電線3種」としてコマツとセットで語られる",
+      "rationale": "米キャタピラー・ディアーが平均+2.69%。フジクラ・住友電工・古河電工等は買い目線で想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.41059543315875097,
+      "validation_label": "✅ 中程度の連動を確認"
+    },
+    {
+      "sector_name": "通信（配当ディフェンシブ）",
+      "us_label": "ベライゾン・AT&T",
+      "us_avg_change_pct": 1.3215621141689837,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "KDDI",
+        "NTT",
+        "ソフトバンク"
+      ],
+      "correlation_strength": "medium",
+      "note": "ディフェンシブ資金フロー時に連動。日本特有の材料（粉飾等）には非連動",
+      "rationale": "米ベライゾン・AT&Tが平均+1.32%。KDDI・NTT・ソフトバンク等はやや買い寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.2659865445855227,
+      "validation_label": "✅ 中程度の連動を確認"
+    },
+    {
+      "sector_name": "軍需・防衛",
+      "us_label": "ロッキード・RTX等",
+      "us_avg_change_pct": 1.2891885754827515,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "三菱重工業",
+        "IHI",
+        "川崎重工業"
+      ],
+      "correlation_strength": "high",
+      "note": "地政学リスク連動。戦争懸念時の強い順張りセクター",
+      "rationale": "米ロッキード・RTX等が平均+1.29%。三菱重工業・IHI・川崎重工業等はやや買い寄りで想定。",
+      "validation_verdict": "weak",
+      "validation_pearson_r": 0.29154619542589977,
+      "validation_label": "△ 期待より弱い連動"
+    },
+    {
+      "sector_name": "エネルギー（原油）",
+      "us_label": "エクソン・シェブロン等",
+      "us_avg_change_pct": 1.1192755793872171,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "INPEX",
+        "ENEOS",
+        "出光興産",
+        "コスモエネルギー"
+      ],
+      "correlation_strength": "high",
+      "note": "原油先物・XOM・CVXが上げればINPEX等は高確率で連動",
+      "rationale": "米エクソン・シェブロン等が平均+1.12%。INPEX・ENEOS・出光興産等はやや買い寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.4110819885482529,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "SaaS・ソフトウェア",
+      "us_label": "セールスフォース・MSFT等",
+      "us_avg_change_pct": 0.9748186803596459,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "富士通",
+        "NEC",
+        "NRI",
+        "オービック",
+        "マネーフォワード"
+      ],
+      "correlation_strength": "medium",
+      "note": "「アメリカ下げ戦犯・ソフトウェアSaaS系」として頻出。下げ時の連動が特に強い",
+      "rationale": "米セールスフォース・MSFT等が平均+0.97%。富士通・NEC・NRI等はやや買い寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.5016602578672423,
+      "validation_label": "✅ 中程度の連動を確認"
+    },
+    {
+      "sector_name": "海運・物流",
+      "us_label": "UPS・FedEx",
+      "us_avg_change_pct": 0.9622528681996867,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "日本郵船",
+        "商船三井",
+        "川崎汽船"
+      ],
+      "correlation_strength": "low",
+      "note": "連動は弱め。海運は日本独自の材料（海峡・BDI）の影響が大きい",
+      "rationale": "米UPS・FedExが平均+0.96%。日本郵船・商船三井・川崎汽船等はやや買い寄りで想定。",
+      "validation_verdict": "contradicted",
+      "validation_pearson_r": -0.13059810229890684,
+      "validation_label": "⚠️ 期待と逆方向の相関"
+    },
+    {
+      "sector_name": "生活防衛（配当王）",
+      "us_label": "コカコーラ・P&G等",
+      "us_avg_change_pct": -0.15458514201832085,
+      "direction": "neutral",
+      "signal_strength": "neutral",
+      "jp_stocks": [
+        "花王",
+        "味の素",
+        "明治HD",
+        "キッコーマン"
+      ],
+      "correlation_strength": "low",
+      "note": "連動は弱い。配当ディフェンシブ資金フロー時のみ同方向",
+      "rationale": "米コカコーラ・P&G等が平均-0.15%。方向感なし、様子見。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.277517102868274,
+      "validation_label": "✅ 想定より強い連動"
+    }
+  ],
+  "recent_history": [
+    {
+      "date": "2026-11-30",
+      "verdict": "buy_bias",
+      "verdict_label": "買いポジ主体",
+      "confidence": "high",
+      "futures_diff": 288.890625,
+      "nasdaq_pct": 2.305197198062592,
+      "dow_pct": 1.1796679882632555,
+      "sox_pct": 4.6935175361698445,
+      "warnings": [
+        "🗓️ 月末 × 月足陰線 = ショートカバー買い警戒"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "verdict": "hands_off",
+      "verdict_label": "初心者手出し無用",
+      "confidence": "low",
+      "futures_diff": -2.828125,
+      "nasdaq_pct": -0.622487362128954,
+      "dow_pct": 0.32837719206106897,
+      "sox_pct": -0.6525858866402445,
+      "warnings": [
+        "📅 金曜 × 週足陽線 = 手仕舞い売り警戒",
+        "🇺🇸 米国休場明け = 連動の材料なし"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "verdict": "hands_off",
+      "verdict_label": "初心者手出し無用",
+      "confidence": "low",
+      "futures_diff": 21.26171875,
+      "nasdaq_pct": -0.6224791327410162,
+      "dow_pct": 0.32827566752964277,
+      "sox_pct": -0.6525637737050616,
+      "warnings": []
+    },
+    {
+      "date": "2026-11-25",
+      "verdict": "hands_off",
+      "verdict_label": "初心者手出し無用",
+      "confidence": "low",
+      "futures_diff": 49.6484375,
+      "nasdaq_pct": -1.477907758766417,
+      "dow_pct": 0.8536908772321938,
+      "sox_pct": -7.880119733192448,
+      "warnings": []
+    },
+    {
+      "date": "2026-11-24",
+      "verdict": "hands_off",
+      "verdict_label": "初心者手出し無用",
+      "confidence": "low",
+      "futures_diff": -73.859375,
+      "nasdaq_pct": 6.507417179449404,
+      "dow_pct": 3.0073952701814566,
+      "sox_pct": 14.026846152023676,
+      "warnings": [
+        "🏖️ 連休明け（3日休み）= 窓が大きくなりやすい"
+      ]
+    }
+  ],
+  "stock_picks": {
+    "available": false,
+    "reason": "指数判定が出ているため、本機能は表示しません",
+    "picks": []
+  },
+  "trading_rules": {
+    "day_type": "trend_up",
+    "tone": "caution",
+    "headline": "📈 米国株は上げ（寄り前の判定・参考）。向きは 9:10 に決める",
+    "subline": "寄り前の判定は日経平均には少し効くが、承認・試用銘柄の寄り後の向きはほぼ五分（検証）。向きは 09:10 に、最初の10分を見て決める。",
+    "day_rules": [
+      "上げやすい地合いでも、寄りから下げている銘柄を買いで拾わない",
+      "逆行したら即損切り（-3,000〜5,000円）。粘らない"
+    ],
+    "always_rules": [
+      "09:10までは入らない。最初の10分の値幅が小さい日は、その向きに順張り（銘柄ページの「9:10 の確認」）",
+      "寄りから大きく動いた銘柄を、逆向きに拾わない（落ちるナイフを掴まない）",
+      "10:00前に「取引終了」を宣言する",
+      "1日 -10,000円 でその日は終了",
+      "株数は100株まで（200株以上は使わない）",
+      "2回続けて損切りしたら、その日は終了",
+      "触るのは フジクラ(5803)・SBG(9984) だけ。太陽誘電(6976)・イビデン(4062)・アドバンテスト(6857) と承認外の銘柄は触らない",
+      "試用：村田(6981) は 100株だけ・10:00前だけ・-5,000円で即損切り",
+      "注文画面で「日計り」になっているか毎回確認する"
+    ],
+    "checks": {
+      "approved_codes": [
+        "5803",
+        "9984"
+      ],
+      "daily_loss_limit_yen": 10000,
+      "end_time": "10:00",
+      "require_day_trade": true,
+      "direction": null,
+      "decide_at": "09:10",
+      "first10": {
+        "5803": {
+          "small": 33.5,
+          "knife": 44.9
+        },
+        "9984": {
+          "small": 49.1,
+          "knife": 71.5
+        },
+        "6981": {
+          "small": 79.0,
+          "knife": 119.0
+        }
+      },
+      "per_trade_stop_yen": 5000,
+      "max_qty": 100,
+      "wait_window": null,
+      "max_consecutive_losses": 2,
+      "trial": {
+        "codes": [
+          "6981"
+        ],
+        "names": [
+          "村田"
+        ],
+        "since": "2026-10-29",
+        "max_qty": 100,
+        "stop_yen": 5000,
+        "review_after": 20
+      }
+    }
+  },
+  "generated_after_open": false,
+  "focus_stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "us_label": "光ファイバー・AIデータセンター（コーニング・コヒレント・ルメンタム・バーティブ）",
+      "us_avg_change_pct": 7.4901259912095846,
+      "us_changes": {
+        "GLW": 4.828415872337644,
+        "COHR": 14.06799046907068,
+        "LITE": 7.983973180287385,
+        "VRT": 3.080124443142629
+      },
+      "direction": "bullish",
+      "strength": "strong",
+      "gap_text": "寄りは高く始まりやすい（窓の連動：検証済み r=+0.67）",
+      "intraday_text": "寄り後の方向は読めない（r=+0.08）。寄り値で飛びつかない",
+      "conflict_with_market": false,
+      "conflict_text": "",
+      "validation": {
+        "code": "5803",
+        "name": "フジクラ",
+        "us_label": "光ファイバー・AIデータセンター（コーニング・コヒレント・ルメンタム・バーティブ）",
+        "us_tickers_used": [
+          "COHR",
+          "GLW",
+          "LITE",
+          "VRT"
+        ],
+        "n": 231,
+        "gap_r": 0.6739451321616179,
+        "gap_p": 6.037347869798899e-32,
+        "intraday_r": 0.0750488390637178,
+        "intraday_p": 0.25593198225596603,
+        "gap_link": "confirmed",
+        "intraday_link": "none",
+        "us_up": {
+          "n": 104,
+          "mean_gap": 2.353426449415196,
+          "mean_intraday": 0.28774877124000614,
+          "gap_hit": 0.7788461538461539,
+          "intraday_hit": 0.5
+        },
+        "us_down": {
+          "n": 80,
+          "mean_gap": -2.7159756830729878,
+          "mean_intraday": -0.6445001614215782,
+          "gap_hit": 0.825,
+          "intraday_hit": 0.5625
+        },
+        "per_proxy": {
+          "GLW": {
+            "gap_r": 0.6811015243599986,
+            "intraday_r": 0.10670965283278204,
+            "n": 231
+          },
+          "COHR": {
+            "gap_r": 0.6122815892551026,
+            "intraday_r": 0.04003902178133884,
+            "n": 231
+          },
+          "LITE": {
+            "gap_r": 0.566550068936519,
+            "intraday_r": 0.09522756767918529,
+            "n": 231
+          },
+          "VRT": {
+            "gap_r": 0.5508811147144097,
+            "intraday_r": 0.019904889514940988,
+            "n": 231
+          }
+        },
+        "gap_label": "✅ 連動を確認",
+        "intraday_label": "✗ 連動なし"
+      },
+      "note": "AIデータセンター向け光ファイバー需要で動く。建機株（CAT等）より光通信・DC関連が近い",
+      "trial": false,
+      "range": {
+        "available": true,
+        "as_of": "2026-11-27",
+        "last_close": 2199.5,
+        "window": 10,
+        "pred_pct": 7.104479800528272,
+        "pred_yen": 156.26303321261932,
+        "lot_yen": 15626.303321261932,
+        "shares": 100,
+        "rough_yen": 191.271960784536,
+        "level": "high",
+        "level_text": "最近の値幅はいつもより大きい（普段の1.5倍）",
+        "stop_yen": 5000,
+        "stop_width": 50.0,
+        "stop_frac": 0.31997331020681963,
+        "validation": {
+          "window": 10,
+          "n": 232,
+          "r": 0.3653515403773875,
+          "p": 9.793175555183305e-09,
+          "within_rate": 0.5732758620689655,
+          "median_ratio": 0.9426523186487833,
+          "rough_ratio": 1.2240384488395395
+        },
+        "morning": {
+          "available": true,
+          "n": 57,
+          "morning_yen": 94.97516736562615,
+          "morning_lot_yen": 9497.516736562615,
+          "rough_lot_yen": 11851.782136002232,
+          "first5_lot_yen": 7031.8364945678695,
+          "first5_morning_lot_yen": 12574.777028395754,
+          "earnings_today": false,
+          "earnings_ratio": 2.5714959418862757,
+          "earnings_n": 8,
+          "next_earnings": "2027-02-09"
+        }
+      },
+      "excursion": {
+        "n": 57,
+        "up_med": 0.28752421683142715,
+        "up_p80": 0.6085281201469356,
+        "down_med": 0.2646475119025447,
+        "down_p80": 0.5521842481783458,
+        "source": "売買代金上位20銘柄・5分足60日（VIX は日足2年）"
+      },
+      "first10_guide": {
+        "n_days": 60,
+        "by_k": [
+          {
+            "k": 1.0,
+            "n": 2252,
+            "win": 0.49644760213143874,
+            "decided": 0.9182948490230906,
+            "mean_r": -0.004440497335701598
+          },
+          {
+            "k": 1.5,
+            "n": 2252,
+            "win": 0.42761989342806395,
+            "decided": 0.8126110124333925,
+            "mean_r": -0.004425010678175121
+          },
+          {
+            "k": 2.0,
+            "n": 2252,
+            "win": 0.4058614564831261,
+            "decided": 0.7206927175843695,
+            "mean_r": 0.006253790297549071
+          },
+          {
+            "k": 3.0,
+            "n": 2252,
+            "win": 0.38987566607460034,
+            "decided": 0.5928063943161634,
+            "mean_r": -0.009489398392564992
+          }
+        ],
+        "by_size": [
+          {
+            "size": "小さい",
+            "n": 307,
+            "follow_r": 0.15264577592928552,
+            "follow_win": 0.5276872964169381,
+            "fade_r": -0.18654378428904536,
+            "fade_win": 0.34527687296416937,
+            "p_follow": 0.013275793675921063,
+            "p_fade": 0.00162774571685025,
+            "q_follow": 0.03318948418980266,
+            "q_fade": 0.0054258190561675
+          },
+          {
+            "size": "ふつう",
+            "n": 318,
+            "follow_r": 0.0024563052827462507,
+            "follow_win": 0.4276729559748428,
+            "fade_r": -0.08087080960328737,
+            "fade_win": 0.39308176100628933,
+            "p_follow": 0.9687884190792831,
+            "p_fade": 0.18790728702355333,
+            "q_follow": 0.968788419079283,
+            "q_fade": 0.3131788117059222
+          },
+          {
+            "size": "大きい",
+            "n": 501,
+            "follow_r": 0.023345768991384155,
+            "follow_win": 0.437125748502994,
+            "fade_r": 0.02730767790108685,
+            "fade_win": 0.4291417165668663,
+            "p_follow": 0.6515313771642622,
+            "p_fade": 0.5991049180675867,
+            "q_follow": 0.8144142214553278,
+            "q_fade": 0.8144142214553278
+          }
+        ],
+        "cuts": [
+          0.2145497543162463,
+          0.3030253676600918
+        ]
+      },
+      "us_range": {
+        "bucket": "3%以上",
+        "multiplier": null,
+        "n": 305,
+        "evidence": "検証（1194日）：米関連株が3%以上動いた翌日の値幅は目安の 1.08倍（305回）・1%未満の日は 1.00倍",
+        "significant": false
+      },
+      "plan": {
+        "bracket": {
+          "stop_width": 31,
+          "target_width": 46,
+          "stop_yen": 3100,
+          "target_yen": 4600,
+          "morning_width": 94.97516736562615,
+          "capped": false,
+          "reachable": true,
+          "skip": false,
+          "notes": []
+        },
+        "levels": {
+          "up": [
+            {
+              "kind": "キリ",
+              "price": 2200.0,
+              "dist": 0.5,
+              "side": "up"
+            },
+            {
+              "kind": "前日高値",
+              "price": 2203.0,
+              "dist": 3.5,
+              "side": "up"
+            },
+            {
+              "kind": "キリ",
+              "price": 2300.0,
+              "dist": 100.5,
+              "side": "up"
+            }
+          ],
+          "down": [
+            {
+              "kind": "キリ",
+              "price": 2100.0,
+              "dist": -99.5,
+              "side": "down"
+            }
+          ]
+        },
+        "prev_close": 2199.5,
+        "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
+      },
+      "notes": [
+        {
+          "text": "25日線乖離 -30.3%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "level": "muted"
+        },
+        {
+          "text": "3月決算（中間 9月）。権利付き最終日・権利落ち日は上の警告に出る",
+          "level": "muted"
+        }
+      ]
+    },
+    {
+      "code": "9984",
+      "name": "ソフトバンクG",
+      "us_label": "Arm・NVIDIA・ナスダック100",
+      "us_avg_change_pct": 3.23484729985671,
+      "us_changes": {
+        "ARM": 6.216338856043313,
+        "NVDA": 0.7970545325399092,
+        "QQQ": 2.691148510986907
+      },
+      "direction": "bullish",
+      "strength": "strong",
+      "gap_text": "寄りは高く始まりやすい（窓の連動：検証済み r=+0.69）",
+      "intraday_text": "寄り後の方向は読めない（r=-0.09）。寄り値で飛びつかない",
+      "conflict_with_market": false,
+      "conflict_text": "",
+      "validation": {
+        "code": "9984",
+        "name": "ソフトバンクG",
+        "us_label": "Arm・NVIDIA・ナスダック100",
+        "us_tickers_used": [
+          "ARM",
+          "NVDA",
+          "QQQ"
+        ],
+        "n": 231,
+        "gap_r": 0.6949497512363239,
+        "gap_p": 1.1928470850337412e-34,
+        "intraday_r": -0.08604354851169142,
+        "intraday_p": 0.19255004780494223,
+        "gap_link": "confirmed",
+        "intraday_link": "none",
+        "us_up": {
+          "n": 71,
+          "mean_gap": 3.4913318940938143,
+          "mean_intraday": -0.2071885415949803,
+          "gap_hit": 0.9014084507042254,
+          "intraday_hit": 0.4084507042253521
+        },
+        "us_down": {
+          "n": 71,
+          "mean_gap": -3.454398024226689,
+          "mean_intraday": -0.15216726933007327,
+          "gap_hit": 0.8591549295774648,
+          "intraday_hit": 0.49295774647887325
+        },
+        "per_proxy": {
+          "ARM": {
+            "gap_r": 0.6884012157180339,
+            "intraday_r": -0.015910160796266882,
+            "n": 231
+          },
+          "NVDA": {
+            "gap_r": 0.4396751464973322,
+            "intraday_r": -0.15352184248329376,
+            "n": 231
+          },
+          "QQQ": {
+            "gap_r": 0.6349444194651079,
+            "intraday_r": -0.11234204484560285,
+            "n": 231
+          }
+        },
+        "gap_label": "✅ 連動を確認",
+        "intraday_label": "✗ 連動なし"
+      },
+      "note": "保有株Arm（約9割保有）とAI関連の値動きに敏感",
+      "trial": false,
+      "range": {
+        "available": true,
+        "as_of": "2026-11-27",
+        "last_close": 2984.5,
+        "window": 10,
+        "pred_pct": 7.668246953069859,
+        "pred_yen": 228.85883031436998,
+        "lot_yen": 22885.883031437,
+        "shares": 100,
+        "rough_yen": 307.7414562507587,
+        "level": "high",
+        "level_text": "最近の値幅はいつもより大きい（普段の1.4倍）",
+        "stop_yen": 5000,
+        "stop_width": 50.0,
+        "stop_frac": 0.21847529296255655,
+        "validation": {
+          "window": 10,
+          "n": 232,
+          "r": 0.28140316413496297,
+          "p": 1.3532832869016525e-05,
+          "within_rate": 0.5517241379310345,
+          "median_ratio": 0.9345097030618588,
+          "rough_ratio": 1.3446780962221656
+        },
+        "morning": {
+          "available": true,
+          "n": 51,
+          "morning_yen": 140.44636869566736,
+          "morning_lot_yen": 14044.636869566735,
+          "rough_lot_yen": 19552.58545560584,
+          "first5_lot_yen": 10298.64736414665,
+          "first5_morning_lot_yen": 18416.69589420369,
+          "earnings_today": false,
+          "earnings_ratio": 1.4731090913942184,
+          "earnings_n": 8,
+          "next_earnings": "2027-02-11"
+        }
+      },
+      "excursion": {
+        "n": 51,
+        "up_med": 0.21076959155953398,
+        "up_p80": 0.6239233581351821,
+        "down_med": 0.31262915573119887,
+        "down_p80": 0.5148486413371682,
+        "source": "売買代金上位20銘柄・5分足60日（VIX は日足2年）"
+      },
+      "first10_guide": {
+        "n_days": 60,
+        "by_k": [
+          {
+            "k": 1.0,
+            "n": 2252,
+            "win": 0.49644760213143874,
+            "decided": 0.9182948490230906,
+            "mean_r": -0.004440497335701598
+          },
+          {
+            "k": 1.5,
+            "n": 2252,
+            "win": 0.42761989342806395,
+            "decided": 0.8126110124333925,
+            "mean_r": -0.004425010678175121
+          },
+          {
+            "k": 2.0,
+            "n": 2252,
+            "win": 0.4058614564831261,
+            "decided": 0.7206927175843695,
+            "mean_r": 0.006253790297549071
+          },
+          {
+            "k": 3.0,
+            "n": 2252,
+            "win": 0.38987566607460034,
+            "decided": 0.5928063943161634,
+            "mean_r": -0.009489398392564992
+          }
+        ],
+        "by_size": [
+          {
+            "size": "小さい",
+            "n": 307,
+            "follow_r": 0.15264577592928552,
+            "follow_win": 0.5276872964169381,
+            "fade_r": -0.18654378428904536,
+            "fade_win": 0.34527687296416937,
+            "p_follow": 0.013275793675921063,
+            "p_fade": 0.00162774571685025,
+            "q_follow": 0.03318948418980266,
+            "q_fade": 0.0054258190561675
+          },
+          {
+            "size": "ふつう",
+            "n": 318,
+            "follow_r": 0.0024563052827462507,
+            "follow_win": 0.4276729559748428,
+            "fade_r": -0.08087080960328737,
+            "fade_win": 0.39308176100628933,
+            "p_follow": 0.9687884190792831,
+            "p_fade": 0.18790728702355333,
+            "q_follow": 0.968788419079283,
+            "q_fade": 0.3131788117059222
+          },
+          {
+            "size": "大きい",
+            "n": 501,
+            "follow_r": 0.023345768991384155,
+            "follow_win": 0.437125748502994,
+            "fade_r": 0.02730767790108685,
+            "fade_win": 0.4291417165668663,
+            "p_follow": 0.6515313771642622,
+            "p_fade": 0.5991049180675867,
+            "q_follow": 0.8144142214553278,
+            "q_fade": 0.8144142214553278
+          }
+        ],
+        "cuts": [
+          0.2145497543162463,
+          0.3030253676600918
+        ]
+      },
+      "us_range": {
+        "bucket": "3%以上",
+        "multiplier": null,
+        "n": 239,
+        "evidence": "検証（1191日）：米関連株が3%以上動いた翌日の値幅は目安の 1.06倍（239回）・1%未満の日は 0.97倍",
+        "significant": false
+      },
+      "plan": {
+        "bracket": {
+          "stop_width": 46,
+          "target_width": 69,
+          "stop_yen": 4600,
+          "target_yen": 6900,
+          "morning_width": 140.44636869566736,
+          "capped": false,
+          "reachable": true,
+          "skip": false,
+          "notes": []
+        },
+        "levels": {
+          "up": [
+            {
+              "kind": "キリ（大）",
+              "price": 3000.0,
+              "dist": 15.5,
+              "side": "up"
+            },
+            {
+              "kind": "前日高値",
+              "price": 3007.0,
+              "dist": 22.5,
+              "side": "up"
+            },
+            {
+              "kind": "キリ",
+              "price": 3100.0,
+              "dist": 115.5,
+              "side": "up"
+            }
+          ],
+          "down": [
+            {
+              "kind": "キリ",
+              "price": 2900.0,
+              "dist": -84.5,
+              "side": "down"
+            },
+            {
+              "kind": "キリ",
+              "price": 2800.0,
+              "dist": -184.5,
+              "side": "down"
+            },
+            {
+              "kind": "前日安値",
+              "price": 2785.0,
+              "dist": -199.5,
+              "side": "down"
+            }
+          ]
+        },
+        "prev_close": 2984.5,
+        "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
+      },
+      "notes": [
+        {
+          "text": "25日線乖離 -20.8%・月足 陰線1本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "level": "muted"
+        },
+        {
+          "text": "3月決算（中間 9月）。権利付き最終日・権利落ち日は上の警告に出る",
+          "level": "muted"
+        }
+      ]
+    },
+    {
+      "code": "6981",
+      "name": "村田製作所",
+      "us_label": "半導体ETF・ナスダック100・NVIDIA（AIサーバー向け電子部品）",
+      "us_avg_change_pct": 2.748920681004615,
+      "us_changes": {
+        "SOXX": 4.758558999487028,
+        "QQQ": 2.691148510986907,
+        "NVDA": 0.7970545325399092
+      },
+      "direction": "bullish",
+      "strength": "strong",
+      "gap_text": "寄りは高く始まりやすい（窓の連動：検証済み r=+0.63）",
+      "intraday_text": "寄り後の方向は読めない（r=-0.06）。寄り値で飛びつかない",
+      "conflict_with_market": false,
+      "conflict_text": "",
+      "validation": {
+        "code": "6981",
+        "name": "村田製作所",
+        "us_label": "半導体ETF・ナスダック100・NVIDIA（AIサーバー向け電子部品）",
+        "us_tickers_used": [
+          "NVDA",
+          "QQQ",
+          "SOXX"
+        ],
+        "n": 231,
+        "gap_r": 0.6315975862329934,
+        "gap_p": 4.040511823326276e-27,
+        "intraday_r": -0.0584149738978081,
+        "intraday_p": 0.3768207094849641,
+        "gap_link": "confirmed",
+        "intraday_link": "none",
+        "us_up": {
+          "n": 78,
+          "mean_gap": 1.8379199873746306,
+          "mean_intraday": -0.18982566612799012,
+          "gap_hit": 0.7435897435897436,
+          "intraday_hit": 0.47435897435897434
+        },
+        "us_down": {
+          "n": 59,
+          "mean_gap": -3.145924184071665,
+          "mean_intraday": 0.4172703617921807,
+          "gap_hit": 0.847457627118644,
+          "intraday_hit": 0.4067796610169492
+        },
+        "per_proxy": {
+          "SOXX": {
+            "gap_r": 0.6530708882931129,
+            "intraday_r": -0.04104559049781256,
+            "n": 231
+          },
+          "QQQ": {
+            "gap_r": 0.6120106210073194,
+            "intraday_r": -0.07323392948485694,
+            "n": 231
+          },
+          "NVDA": {
+            "gap_r": 0.46705908482630704,
+            "intraday_r": -0.055591183464813156,
+            "n": 231
+          }
+        },
+        "gap_label": "✅ 連動を確認",
+        "intraday_label": "✗ 連動なし"
+      },
+      "note": "試用銘柄。100株だけ・10時前だけ・-5,000円で即損切り。値動きは承認銘柄の約2倍",
+      "trial": true,
+      "range": {
+        "available": true,
+        "as_of": "2026-11-27",
+        "last_close": 5087.0,
+        "window": 10,
+        "pred_pct": 7.23892679541339,
+        "pred_yen": 368.2442060826791,
+        "lot_yen": 36824.42060826791,
+        "shares": 100,
+        "rough_yen": 487.74752974867596,
+        "level": "high",
+        "level_text": "最近の値幅はいつもより大きい（普段の1.4倍）",
+        "stop_yen": 5000,
+        "stop_width": 50.0,
+        "stop_frac": 0.13577946149347933,
+        "validation": {
+          "window": 10,
+          "n": 232,
+          "r": 0.6145941678032383,
+          "p": 1.7253422570890454e-25,
+          "within_rate": 0.5991379310344828,
+          "median_ratio": 0.9477814322442457,
+          "rough_ratio": 1.3245219386810003
+        },
+        "morning": {
+          "available": true,
+          "n": 55,
+          "morning_yen": 243.91935943901686,
+          "morning_lot_yen": 24391.935943901684,
+          "rough_lot_yen": 31966.116313353643,
+          "first5_lot_yen": 16570.98927372056,
+          "first5_morning_lot_yen": 29633.29642518646,
+          "earnings_today": false,
+          "earnings_ratio": 3.2509464652489024,
+          "earnings_n": 8,
+          "next_earnings": "2027-02-02"
+        }
+      },
+      "excursion": {
+        "n": 55,
+        "up_med": 0.32303705408174205,
+        "up_p80": 0.5947226821550523,
+        "down_med": 0.3011462180855389,
+        "down_p80": 0.513304133887018,
+        "source": "売買代金上位20銘柄・5分足60日（VIX は日足2年）"
+      },
+      "first10_guide": {
+        "n_days": 60,
+        "by_k": [
+          {
+            "k": 1.0,
+            "n": 2252,
+            "win": 0.49644760213143874,
+            "decided": 0.9182948490230906,
+            "mean_r": -0.004440497335701598
+          },
+          {
+            "k": 1.5,
+            "n": 2252,
+            "win": 0.42761989342806395,
+            "decided": 0.8126110124333925,
+            "mean_r": -0.004425010678175121
+          },
+          {
+            "k": 2.0,
+            "n": 2252,
+            "win": 0.4058614564831261,
+            "decided": 0.7206927175843695,
+            "mean_r": 0.006253790297549071
+          },
+          {
+            "k": 3.0,
+            "n": 2252,
+            "win": 0.38987566607460034,
+            "decided": 0.5928063943161634,
+            "mean_r": -0.009489398392564992
+          }
+        ],
+        "by_size": [
+          {
+            "size": "小さい",
+            "n": 307,
+            "follow_r": 0.15264577592928552,
+            "follow_win": 0.5276872964169381,
+            "fade_r": -0.18654378428904536,
+            "fade_win": 0.34527687296416937,
+            "p_follow": 0.013275793675921063,
+            "p_fade": 0.00162774571685025,
+            "q_follow": 0.03318948418980266,
+            "q_fade": 0.0054258190561675
+          },
+          {
+            "size": "ふつう",
+            "n": 318,
+            "follow_r": 0.0024563052827462507,
+            "follow_win": 0.4276729559748428,
+            "fade_r": -0.08087080960328737,
+            "fade_win": 0.39308176100628933,
+            "p_follow": 0.9687884190792831,
+            "p_fade": 0.18790728702355333,
+            "q_follow": 0.968788419079283,
+            "q_fade": 0.3131788117059222
+          },
+          {
+            "size": "大きい",
+            "n": 501,
+            "follow_r": 0.023345768991384155,
+            "follow_win": 0.437125748502994,
+            "fade_r": 0.02730767790108685,
+            "fade_win": 0.4291417165668663,
+            "p_follow": 0.6515313771642622,
+            "p_fade": 0.5991049180675867,
+            "q_follow": 0.8144142214553278,
+            "q_fade": 0.8144142214553278
+          }
+        ],
+        "cuts": [
+          0.2145497543162463,
+          0.3030253676600918
+        ]
+      },
+      "us_range": {
+        "bucket": "2〜3%",
+        "multiplier": null,
+        "n": 189,
+        "evidence": "検証（1190日）：米関連株が2〜3%動いた翌日の値幅は目安の 0.98倍（189回）・1%未満の日は 1.00倍",
+        "significant": false
+      },
+      "plan": {
+        "bracket": {
+          "stop_width": 50,
+          "target_width": 75,
+          "stop_yen": 5000,
+          "target_yen": 7500,
+          "morning_width": 243.91935943901686,
+          "capped": true,
+          "reachable": true,
+          "skip": false,
+          "notes": [
+            "9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい"
+          ]
+        },
+        "levels": {
+          "up": [
+            {
+              "kind": "キリ",
+              "price": 5100.0,
+              "dist": 13.0,
+              "side": "up"
+            },
+            {
+              "kind": "前日高値",
+              "price": 5118.0,
+              "dist": 31.0,
+              "side": "up"
+            },
+            {
+              "kind": "5日高値・キリ",
+              "price": 5400.0,
+              "dist": 313.0,
+              "side": "up"
+            }
+          ],
+          "down": [
+            {
+              "kind": "キリ（大）",
+              "price": 5000.0,
+              "dist": -87.0,
+              "side": "down"
+            },
+            {
+              "kind": "キリ",
+              "price": 4900.0,
+              "dist": -187.0,
+              "side": "down"
+            },
+            {
+              "kind": "前日安値",
+              "price": 4772.0,
+              "dist": -315.0,
+              "side": "down"
+            }
+          ]
+        },
+        "prev_close": 5087.0,
+        "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
+      },
+      "notes": [
+        {
+          "text": "25日線乖離 -7.9%・月足 陰線1本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "level": "muted"
+        },
+        {
+          "text": "3月決算（中間 9月）。権利付き最終日・権利落ち日は上の警告に出る",
+          "level": "muted"
+        }
+      ]
+    }
+  ]
+}

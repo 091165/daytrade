@@ -662,5 +662,13 @@
     "confidence": "low",
     "reconstructed": false,
     "generated_after_open": true
+  },
+  {
+    "date": "2026-11-30",
+    "verdict": "buy_bias",
+    "verdict_label": "買いポジ主体",
+    "confidence": "high",
+    "reconstructed": false,
+    "generated_after_open": false
   }
 ]
