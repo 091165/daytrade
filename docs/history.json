@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-09",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": -54.26953125,
-    "nasdaq_pct": -0.3228511582919036,
-    "dow_pct": -1.1760526217254763,
-    "sox_pct": 1.3004345710950993,
-    "warnings": []
-  },
-  {
     "date": "2026-09-10",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -719,6 +708,19 @@
     "sox_pct": 4.6935175361698445,
     "warnings": [
       "🗓️ 月末 × 月足陰線 = ショートカバー買い警戒"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "verdict": "hands_off",
+    "verdict_label": "初心者手出し無用",
+    "confidence": "low",
+    "futures_diff": 179.1484375,
+    "nasdaq_pct": 1.4493086781740105,
+    "dow_pct": 0.09608886026994945,
+    "sox_pct": 2.7430930231989503,
+    "warnings": [
+      "🆕 月初営業日 = 月間トレンド形成に注目"
     ]
   }
 ]
