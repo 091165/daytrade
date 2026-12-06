@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-14",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": -615.5703125,
-    "nasdaq_pct": 0.9635804410131898,
-    "dow_pct": 0.978001126916106,
-    "sox_pct": 1.80667305142308,
-    "warnings": []
-  },
-  {
     "date": "2026-09-15",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -722,6 +711,19 @@
     "warnings": [
       "📅 金曜 × 週足陽線 = 手仕舞い売り警戒",
       "🇺🇸 今夜は米国の雇用統計"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "verdict": "hands_off",
+    "verdict_label": "初心者手出し無用",
+    "confidence": "low",
+    "futures_diff": 210.26953125,
+    "nasdaq_pct": -2.366446422227564,
+    "dow_pct": -0.7742499155668492,
+    "sox_pct": -6.39663084967359,
+    "warnings": [
+      "🇺🇸 雇用統計明け：S&P500 -1.47%"
     ]
   }
 ]
