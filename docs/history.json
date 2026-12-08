@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-15",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": -145.51171875,
-    "nasdaq_pct": -0.5568100197322234,
-    "dow_pct": -0.28929109527310315,
-    "sox_pct": -5.858582121109612,
-    "warnings": []
-  },
-  {
     "date": "2026-09-16",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -725,5 +714,16 @@
     "warnings": [
       "🇺🇸 雇用統計明け：S&P500 -1.47%"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "verdict": "hands_off",
+    "verdict_label": "初心者手出し無用",
+    "confidence": "low",
+    "futures_diff": -67.328125,
+    "nasdaq_pct": -1.4914769343498668,
+    "dow_pct": -0.670162331560975,
+    "sox_pct": -3.9586823236864244,
+    "warnings": []
   }
 ]
