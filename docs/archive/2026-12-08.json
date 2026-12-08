@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-08T16:16:17.983032+09:00",
+    "timestamp": "2026-12-08T16:34:04.047753+09:00",
     "nikkei": {
       "prev_close": 60012.328125,
       "change_pct": 0.6523764411756616,
@@ -10,7 +10,7 @@
       "month_is_positive": true
     },
     "nikkei_futures": {
-      "price": 59945.0
+      "price": 59895.0
     },
     "etf_1570": {
       "prev_close": 55830.0
@@ -40,12 +40,12 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 160.40899658203125,
-      "usdjpy_change_pct": -0.20592814471870335,
-      "gold_price": 3814.199951171875,
-      "gold_change_pct": 0.7767887857867972,
-      "oil_price": 81.04000091552734,
-      "oil_change_pct": -0.6740966381289848
+      "usdjpy_price": 160.4040069580078,
+      "usdjpy_change_pct": -0.2090323028952068,
+      "gold_price": 3812.89990234375,
+      "gold_change_pct": 0.7424395781310933,
+      "oil_price": 81.12999725341797,
+      "oil_change_pct": -0.5637934858676141
     },
     "us_sector_changes": {
       "ADBE": -1.6880157083156155,
@@ -96,24 +96,24 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 160.40899658203125,
-        "change_pct": -0.20592814471870335,
+        "current": 160.4040069580078,
+        "change_pct": -0.2090323028952068,
         "direction": "flat",
         "interpretation": "変動なし"
       },
       {
         "name": "ゴールド",
         "symbol": "XAU/USD",
-        "current": 3814.199951171875,
-        "change_pct": 0.7767887857867972,
+        "current": 3812.89990234375,
+        "change_pct": 0.7424395781310933,
         "direction": "up",
         "interpretation": "ゴールド小幅上昇"
       },
       {
         "name": "WTI原油",
         "symbol": "CL",
-        "current": 81.04000091552734,
-        "change_pct": -0.6740966381289848,
+        "current": 81.12999725341797,
+        "change_pct": -0.5637934858676141,
         "direction": "down",
         "interpretation": "原油小幅下落"
       }
@@ -142,11 +142,11 @@
       }
     ],
     "us_consensus_direction": "bearish",
-    "futures_diff": -67.328125,
+    "futures_diff": -117.328125,
     "futures_aligned": false,
     "reasons": [
       "米指数が揃って下げ（ナスダック, ダウ, SOX）",
-      "先物の方向性が不明確（現対-67円）",
+      "先物の方向性が不明確（現対-117円）",
       "→ 米日非連動のため、方向性読みづらく様子見"
     ]
   },
@@ -157,7 +157,7 @@
     "agreement_count": 4,
     "agreement_direction": "bearish",
     "sp500_change_pct": -1.0213659311424927,
-    "usdjpy_change_pct": -0.20592814471870335,
+    "usdjpy_change_pct": -0.2090323028952068,
     "evidence": "検証（2022-12-20〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）"
   },
   "kiriban": {
@@ -173,13 +173,13 @@
       }
     },
     "sayatori_signal": {
-      "futures_price": 59945.0,
+      "futures_price": 59895.0,
       "spot_price": 60012.328125,
-      "diff": -67.328125,
-      "abs_diff": 67.328125,
+      "diff": -117.328125,
+      "abs_diff": 117.328125,
       "direction": "neutral",
       "threshold": 1000,
-      "rationale": "現対-67円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
+      "rationale": "現対-117円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
     },
     "round_number_levels": {
       "current_price": 60012.328125,
@@ -381,7 +381,7 @@
       "verdict": "hands_off",
       "verdict_label": "初心者手出し無用",
       "confidence": "low",
-      "futures_diff": -67.328125,
+      "futures_diff": -117.328125,
       "nasdaq_pct": -1.4914769343498668,
       "dow_pct": -0.670162331560975,
       "sox_pct": -3.9586823236864244,
