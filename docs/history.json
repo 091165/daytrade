@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-16",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": -49.46875,
-    "nasdaq_pct": -0.7822372082609053,
-    "dow_pct": -0.6258724497715251,
-    "sox_pct": 0.3976775400052812,
-    "warnings": []
-  },
-  {
     "date": "2026-09-17",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -724,6 +713,17 @@
     "nasdaq_pct": -1.4914769343498668,
     "dow_pct": -0.670162331560975,
     "sox_pct": -3.9586823236864244,
+    "warnings": []
+  },
+  {
+    "date": "2026-12-09",
+    "verdict": "hands_off",
+    "verdict_label": "初心者手出し無用",
+    "confidence": "low",
+    "futures_diff": 12.66015625,
+    "nasdaq_pct": 0.8397128535514442,
+    "dow_pct": 0.6310740988540564,
+    "sox_pct": -0.6453543975479481,
     "warnings": []
   }
 ]
