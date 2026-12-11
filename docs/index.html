@@ -274,13 +274,13 @@ section > h2.section-title {
   <header>
     <h1>📊 Daytrade Signal Board</h1>
     <div class="header-right">
-      <div class="timestamp">Updated: 2026-12-10 19:43 JST</div>
+      <div class="timestamp">Updated: 2026-12-11 20:07 JST</div>
       <a href="./backtest_report.html" class="report-link">🧪 バックテスト検証レポート →</a>
       <a href="../daytrade-journal/review.html" class="report-link">✅ ルール遵守の振り返り →</a>
     </div>
   </header>
 
-  <section><div class="late-notice">⚠️ この判定は寄り付き後（19:43）に作られました。先物の値に当日の値動きが含まれるため、検証済みの寄り前の判定とは条件が異なります。参考程度に。</div></section>
+  <section><div class="late-notice">⚠️ この判定は寄り付き後（20:07）に作られました。先物の値に当日の値動きが含まれるため、検証済みの寄り前の判定とは条件が異なります。参考程度に。</div></section>
 
   
     <section>
@@ -303,6 +303,19 @@ section > h2.section-title {
     
 
   
+    <section>
+      <div class="warnings-wrap">
+        
+        <div class="warning-item" style="border-left-color: var(--accent); background: rgba(251, 191, 36, 0.08);">
+          <div style="font-size: 15px; margin-bottom: 4px; color: var(--accent); font-weight: 600;">📅 金曜 × 週足陰線 = ショートカバー買い警戒</div>
+          <div class="warning-message">今週の日経は陰線。金曜のショートカバーで後場上げの可能性。今朝の現対は今の向きと逆（記事では反転は弱まるとされる）。</div>
+          <div class="warning-action">→ 安易な売りポジ持ち越しに注意。後場の買い戻しに巻き込まれる懸念。</div>
+          <div class="warning-evidence">検証（時間外が逆向きの日・163回）：寄り→引けで今の向きと逆に動いた日 55%・平均 +0.14%</div>
+        </div>
+        
+      </div>
+    </section>
+    
 
   <!-- 本日の日経デイトレ方針 -->
   <section>
@@ -327,34 +340,34 @@ section > h2.section-title {
             
         <div class="us-idx-item">
           <div class="us-idx-name">ナスダック</div>
-          <div class="us-idx-pct" style="color: var(--muted);">+0.16%</div>
+          <div class="us-idx-pct" style="color: var(--short);">-3.03%</div>
         </div>
         
         <div class="us-idx-item">
           <div class="us-idx-name">ダウ</div>
-          <div class="us-idx-pct" style="color: var(--muted);">-0.01%</div>
+          <div class="us-idx-pct" style="color: var(--short);">-3.13%</div>
         </div>
         
         <div class="us-idx-item">
           <div class="us-idx-name">SOX</div>
-          <div class="us-idx-pct" style="color: var(--long);">+3.29%</div>
+          <div class="us-idx-pct" style="color: var(--short);">-4.69%</div>
         </div>
         
           </div>
         </div>
         <div class="direction-meta-item">
           <div class="direction-meta-label">日経先物 現対</div>
-          <div class="futures-value" style="color: var(--long);">+291円</div>
+          <div class="futures-value" style="color: var(--long);">+645円</div>
           <div class="sub" style="font-size: 12px;">
-            先物: ¥60,105 / 現物終値: ¥59,814
+            先物: ¥58,210 / 現物終値: ¥57,565
           </div>
         </div>
       </div>
 
       <div class="reasons-list">
-        <ul><li>米指数に個体差あり（ナスダック=+0.16% / ダウ=-0.01% / SOX+）</li><li>先物の方向性が不明確（現対+291円）</li><li>→ 米指数の個体差が大きく、レンジ・優柔不断相場想定</li></ul>
+        <ul><li>米指数が揃って下げ（ナスダック, ダウ, SOX）</li><li>米弱日強の非連動（現対+645円）</li><li>→ 米日非連動のため、方向性読みづらく様子見</li></ul>
       </div>
-      <div class="v2-ref">参考（判定には使わない）：S&amp;P500 +0.01%・ドル円 +0.24%（小動き）・6材料中 2つが上向き<div class="v2-ev">検証（2022-12-20〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）</div></div>
+      <div class="v2-ref">参考（判定には使わない）：S&amp;P500 -2.91%・ドル円 +0.08%（小動き）・6材料中 4つが下向き<div class="v2-ev">検証（2022-12-20〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）</div></div>
 
       <div class="time-nodes-note">
         💡 <b>時間節目</b>: 9:40・10:00（前場トレ転）／12:30（後場寄り）／14:00・14:30（後場トレ転）
@@ -371,45 +384,45 @@ section > h2.section-title {
         <div class="focus-card">
           <div class="focus-head">
             <div class="focus-name">フジクラ<span class="focus-code">5803</span></div>
-            <div class="focus-dir bullish">▲ 買い寄り（強）</div>
+            <div class="focus-dir bearish">▼ 売り寄り（強）</div>
           </div>
           
-          <div class="focus-us">米関連株の平均 +3.50%（光ファイバー・AIデータセンター（コーニング・コヒレント・ルメンタム・バーティブ））</div>
-          <div class="focus-chips"><span class="focus-chip">GLW <span style="color: var(--long);">+1.6%</span></span><span class="focus-chip">COHR <span style="color: var(--long);">+4.5%</span></span><span class="focus-chip">LITE <span style="color: var(--long);">+4.6%</span></span><span class="focus-chip">VRT <span style="color: var(--long);">+3.5%</span></span></div>
-          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは高く始まりやすい（窓の連動：検証済み r=+0.68）</div>
+          <div class="focus-us">米関連株の平均 -5.14%（光ファイバー・AIデータセンター（コーニング・コヒレント・ルメンタム・バーティブ））</div>
+          <div class="focus-chips"><span class="focus-chip">GLW <span style="color: var(--short);">-6.9%</span></span><span class="focus-chip">COHR <span style="color: var(--short);">-0.7%</span></span><span class="focus-chip">LITE <span style="color: var(--short);">-5.2%</span></span><span class="focus-chip">VRT <span style="color: var(--short);">-7.9%</span></span></div>
+          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは安く始まりやすい（窓の連動：検証済み r=+0.68）</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後の方向は読めない（r=+0.06）。寄り値で飛びつかない</div>
           
-          <div class="focus-plan"><span class="stop">損切り -4,400円</span>　<span class="take">利確 +6,600円</span><span class="muted">（44円幅 / 66円幅・9時台の目安 約134円）</span></div><div class="focus-range-sub">いちばん近い目安：上 2,400（キリ） ／ 下 2,356（前日安値）</div><div class="focus-range-sub">次の決算：02/09</div>
+          <div class="focus-plan"><span class="stop">損切り -4,300円</span>　<span class="take">利確 +6,400円</span><span class="muted">（43円幅 / 64円幅・9時台の目安 約131円）</span></div><div class="focus-range-sub">いちばん近い目安：上 2,482（前日高値） ／ 下 2,331（前日安値）</div><div class="focus-range-sub">次の決算：02/09</div>
           <a class="focus-more" href="stock/5803.html">📈 図と作戦を見る（フジクラのページ）→</a>
         </div>
         
         <div class="focus-card">
           <div class="focus-head">
             <div class="focus-name">ソフトバンクG<span class="focus-code">9984</span></div>
-            <div class="focus-dir bullish">▲ 買い寄り（強）</div>
+            <div class="focus-dir bearish">▼ 売り寄り（強）</div>
           </div>
           
-          <div class="focus-us">米関連株の平均 +2.64%（Arm・NVIDIA・ナスダック100）</div>
-          <div class="focus-chips"><span class="focus-chip">ARM <span style="color: var(--long);">+5.0%</span></span><span class="focus-chip">NVDA <span style="color: var(--long);">+2.3%</span></span><span class="focus-chip">QQQ <span style="color: var(--long);">+0.6%</span></span></div>
-          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは高く始まりやすい（窓の連動：検証済み r=+0.70）</div>
+          <div class="focus-us">米関連株の平均 -4.76%（Arm・NVIDIA・ナスダック100）</div>
+          <div class="focus-chips"><span class="focus-chip">ARM <span style="color: var(--short);">-5.6%</span></span><span class="focus-chip">NVDA <span style="color: var(--short);">-5.5%</span></span><span class="focus-chip">QQQ <span style="color: var(--short);">-3.2%</span></span></div>
+          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは安く始まりやすい（窓の連動：検証済み r=+0.70）</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後の方向は読めない（r=-0.11）。寄り値で飛びつかない</div>
           
-          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約206円）</span></div><div class="focus-range-sub high">⚠️ 9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい</div><div class="focus-range-sub">いちばん近い目安：上 3,377（25日線） ／ 下 3,234（前日安値）</div><div class="focus-range-sub">次の決算：02/11</div>
+          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約205円）</span></div><div class="focus-range-sub high">⚠️ 9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい</div><div class="focus-range-sub">いちばん近い目安：上 3,500（キリ（大）） ／ 下 3,400（キリ）</div><div class="focus-range-sub">次の決算：02/11</div>
           <a class="focus-more" href="stock/9984.html">📈 図と作戦を見る（ソフトバンクGのページ）→</a>
         </div>
         
         <div class="focus-card">
           <div class="focus-head">
             <div class="focus-name">村田製作所<span class="focus-code">6981</span><span class="focus-trial">試用</span></div>
-            <div class="focus-dir bullish">▲ 買い寄り</div>
+            <div class="focus-dir bearish">▼ 売り寄り（強）</div>
           </div>
           <div class="focus-trial-note">🧪 試用銘柄。100株だけ・10時前だけ・-5,000円で即損切り。値動きは承認銘柄の約2倍</div>
-          <div class="focus-us">米関連株の平均 +2.13%（半導体ETF・ナスダック100・NVIDIA（AIサーバー向け電子部品））</div>
-          <div class="focus-chips"><span class="focus-chip">SOXX <span style="color: var(--long);">+3.5%</span></span><span class="focus-chip">QQQ <span style="color: var(--long);">+0.6%</span></span><span class="focus-chip">NVDA <span style="color: var(--long);">+2.3%</span></span></div>
-          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは高く始まりやすい（窓の連動：検証済み r=+0.64）</div>
+          <div class="focus-us">米関連株の平均 -4.57%（半導体ETF・ナスダック100・NVIDIA（AIサーバー向け電子部品））</div>
+          <div class="focus-chips"><span class="focus-chip">SOXX <span style="color: var(--short);">-5.0%</span></span><span class="focus-chip">QQQ <span style="color: var(--short);">-3.2%</span></span><span class="focus-chip">NVDA <span style="color: var(--short);">-5.5%</span></span></div>
+          <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは安く始まりやすい（窓の連動：検証済み r=+0.64）</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後の方向は読めない（r=-0.07）。寄り値で飛びつかない</div>
           
-          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約254円）</span></div><div class="focus-range-sub high">⚠️ 9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい</div><div class="focus-range-sub">いちばん近い目安：上 5,400（キリ） ／ 下 5,300（キリ）</div><div class="focus-range-sub">次の決算：02/02</div>
+          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約257円）</span></div><div class="focus-range-sub high">⚠️ 9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい</div><div class="focus-range-sub">いちばん近い目安：上 5,500（キリ） ／ 下 5,288（前日安値）</div><div class="focus-range-sub">次の決算：02/02</div>
           <a class="focus-more" href="stock/6981.html">📈 図と作戦を見る（村田製作所のページ）→</a>
         </div>
         
@@ -428,8 +441,8 @@ section > h2.section-title {
             <span class="fx-symbol">USD/JPY</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">161.12</span>
-            <span class="fx-change" style="color: var(--muted);">━ +0.24%</span>
+            <span class="fx-price">161.22</span>
+            <span class="fx-change" style="color: var(--muted);">━ +0.08%</span>
           </div>
           <div class="fx-interpretation">変動なし</div>
         </div>
@@ -440,8 +453,8 @@ section > h2.section-title {
             <span class="fx-symbol">XAU/USD</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">$3,794.1</span>
-            <span class="fx-change" style="color: var(--muted);">━ -0.20%</span>
+            <span class="fx-price">$3,752.6</span>
+            <span class="fx-change" style="color: var(--muted);">━ +0.18%</span>
           </div>
           <div class="fx-interpretation">変動なし</div>
         </div>
@@ -452,10 +465,10 @@ section > h2.section-title {
             <span class="fx-symbol">CL</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">$82.35</span>
-            <span class="fx-change" style="color: var(--long);">▲ +0.41%</span>
+            <span class="fx-price">$77.22</span>
+            <span class="fx-change" style="color: var(--short);">▼ -5.73%</span>
           </div>
-          <div class="fx-interpretation">原油小幅上昇</div>
+          <div class="fx-interpretation">原油急落 → リスクオン転換の可能性、エネルギー株は逆風</div>
         </div>
         
       </div>
@@ -468,26 +481,48 @@ section > h2.section-title {
       <h2 class="section-title">💡 個別銘柄の方向感（指数手出し無用日）</h2>
       <div class="picks-grid">
         
-        <div class="pick-card pick-bullish">
+        <div class="pick-card pick-bearish">
           <div class="pick-header">
             <div class="pick-title">
-              ▲ <b>ストレージ半導体</b>
+              ▼ <b>ストレージ半導体</b>
             </div>
-            <span class="pick-badge pick-badge-bullish">買い候補</span>
+            <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
           </div>
           <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米サンディスク等ストレージが平均+4.84%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは買い目線で考えやすい。</div>
+          <div class="pick-rationale">米サンディスク等ストレージが平均-6.86%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
         </div>
         
-        <div class="pick-card pick-bullish">
+        <div class="pick-card pick-bearish">
           <div class="pick-header">
             <div class="pick-title">
-              ▲ <b>半導体</b>
+              ▼ <b>半導体</b>
             </div>
-            <span class="pick-badge pick-badge-bullish">買い候補</span>
+            <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
           </div>
           <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米SOX指数（半導体）が平均+2.81%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは買い目線で考えやすい。</div>
+          <div class="pick-rationale">米SOX指数（半導体）が平均-6.73%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
+        </div>
+        
+        <div class="pick-card pick-bearish">
+          <div class="pick-header">
+            <div class="pick-title">
+              ▼ <b>建機</b>
+            </div>
+            <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
+          </div>
+          <ul class="pick-stocks"></ul>
+          <div class="pick-rationale">米キャタピラー・ディアーが平均-6.10%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
+        </div>
+        
+        <div class="pick-card pick-bearish">
+          <div class="pick-header">
+            <div class="pick-title">
+              ▼ <b>電線（CAT連動系）</b>
+            </div>
+            <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
+          </div>
+          <ul class="pick-stocks"></ul>
+          <div class="pick-rationale">米キャタピラー・ディアーが平均-6.10%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
         </div>
         
         <div class="pick-card pick-bearish">
@@ -498,40 +533,7 @@ section > h2.section-title {
             <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
           </div>
           <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米セールスフォース・MSFT等が平均-2.36%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
-        </div>
-        
-        <div class="pick-card pick-bullish">
-          <div class="pick-header">
-            <div class="pick-title">
-              ▲ <b>建機</b>
-            </div>
-            <span class="pick-badge pick-badge-bullish">買い候補</span>
-          </div>
-          <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米キャタピラー・ディアーが平均+1.88%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは買い目線で考えやすい。</div>
-        </div>
-        
-        <div class="pick-card pick-bullish">
-          <div class="pick-header">
-            <div class="pick-title">
-              ▲ <b>電線（CAT連動系）</b>
-            </div>
-            <span class="pick-badge pick-badge-bullish">買い候補</span>
-          </div>
-          <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米キャタピラー・ディアーが平均+1.88%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは買い目線で考えやすい。</div>
-        </div>
-        
-        <div class="pick-card pick-bearish">
-          <div class="pick-header">
-            <div class="pick-title">
-              ▼ <b>通信（配当ディフェンシブ）</b>
-            </div>
-            <span class="pick-badge pick-badge-bearish">売り（空売り）候補</span>
-          </div>
-          <ul class="pick-stocks"></ul>
-          <div class="pick-rationale">米ベライゾン・AT&Tが平均-1.69%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
+          <div class="pick-rationale">米セールスフォース・MSFT等が平均-2.96%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは売り目線で考えやすい。</div>
         </div>
         
       </div>
@@ -551,20 +553,20 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>ストレージ半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.46">✓ 検証済</span>
+          ▼ <b>ストレージ半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.46">✓ 検証済</span>
         </div>
-        <div class="sector-avg dir-bullish">
-          +4.84%
+        <div class="sector-avg dir-bearish">
+          -6.86%
         </div>
       </div>
       <div class="sector-bar-container">
         <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bullish" style="width: 100%; left: 50%;"></div>
+        <div class="sector-bar bar-bearish" style="width: 100%; left: -50%;"></div>
       </div>
       <div class="sector-detail">
         <div class="sector-us-label">米: サンディスク等ストレージ</div>
         <div class="sector-jp-stocks">日: キオクシア</div>
-        <div class="sector-action">→ <b class="dir-bullish">買い目線</b></div>
+        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
       </div>
       <div class="sector-note">キオクシアはサンディスクの動きに強く連動。半導体カルテットとは別扱いが鉄則</div>
     </div>
@@ -572,22 +574,64 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.46">✓ 検証済</span>
+          ▼ <b>半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.46">✓ 検証済</span>
         </div>
-        <div class="sector-avg dir-bullish">
-          +2.81%
+        <div class="sector-avg dir-bearish">
+          -6.73%
         </div>
       </div>
       <div class="sector-bar-container">
         <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bullish" style="width: 93.74729162078324%; left: 50%;"></div>
+        <div class="sector-bar bar-bearish" style="width: 100%; left: -50%;"></div>
       </div>
       <div class="sector-detail">
         <div class="sector-us-label">米: SOX指数（半導体）</div>
         <div class="sector-jp-stocks">日: 東京エレクトロン、アドバンテスト、ディスコ、レーザーテック</div>
-        <div class="sector-action">→ <b class="dir-bullish">買い目線</b></div>
+        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
       </div>
       <div class="sector-note">SOX指数との連動が最も強いグループ（半導体カルテット）</div>
+    </div>
+    
+    <div class="sector-card">
+      <div class="sector-header">
+        <div class="sector-title">
+          ▼ <b>建機</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.41">✓ 検証済</span>
+        </div>
+        <div class="sector-avg dir-bearish">
+          -6.10%
+        </div>
+      </div>
+      <div class="sector-bar-container">
+        <div class="sector-bar-center"></div>
+        <div class="sector-bar bar-bearish" style="width: 100%; left: -50%;"></div>
+      </div>
+      <div class="sector-detail">
+        <div class="sector-us-label">米: キャタピラー・ディアー</div>
+        <div class="sector-jp-stocks">日: コマツ、日立建機、クボタ</div>
+        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
+      </div>
+      <div class="sector-note">CAT・DEの動きから翌朝のコマツ方向が読みやすい</div>
+    </div>
+    
+    <div class="sector-card">
+      <div class="sector-header">
+        <div class="sector-title">
+          ▼ <b>電線（CAT連動系）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.37">✓ 検証済</span>
+        </div>
+        <div class="sector-avg dir-bearish">
+          -6.10%
+        </div>
+      </div>
+      <div class="sector-bar-container">
+        <div class="sector-bar-center"></div>
+        <div class="sector-bar bar-bearish" style="width: 100%; left: -50%;"></div>
+      </div>
+      <div class="sector-detail">
+        <div class="sector-us-label">米: キャタピラー・ディアー</div>
+        <div class="sector-jp-stocks">日: フジクラ、住友電工、古河電工</div>
+        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
+      </div>
+      <div class="sector-note">インフラ投資テーマでCAT・DEと一緒に動く傾向。PDFでは「電線3種」としてコマツとセットで語られる</div>
     </div>
     
     <div class="sector-card">
@@ -596,12 +640,12 @@ section > h2.section-title {
           ▼ <b>SaaS・ソフトウェア</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.44">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-bearish">
-          -2.36%
+          -2.96%
         </div>
       </div>
       <div class="sector-bar-container">
         <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bearish" style="width: 78.52660490290991%; left: -28.52660490290991%;"></div>
+        <div class="sector-bar bar-bearish" style="width: 98.82581681514186%; left: -48.82581681514186%;"></div>
       </div>
       <div class="sector-detail">
         <div class="sector-us-label">米: セールスフォース・MSFT等</div>
@@ -614,104 +658,20 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>建機</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.41">✓ 検証済</span>
-        </div>
-        <div class="sector-avg dir-bullish">
-          +1.88%
-        </div>
-      </div>
-      <div class="sector-bar-container">
-        <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bullish" style="width: 62.5048688065144%; left: 50%;"></div>
-      </div>
-      <div class="sector-detail">
-        <div class="sector-us-label">米: キャタピラー・ディアー</div>
-        <div class="sector-jp-stocks">日: コマツ、日立建機、クボタ</div>
-        <div class="sector-action">→ <b class="dir-bullish">買い目線</b></div>
-      </div>
-      <div class="sector-note">CAT・DEの動きから翌朝のコマツ方向が読みやすい</div>
-    </div>
-    
-    <div class="sector-card">
-      <div class="sector-header">
-        <div class="sector-title">
-          ▲ <b>電線（CAT連動系）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.37">✓ 検証済</span>
-        </div>
-        <div class="sector-avg dir-bullish">
-          +1.88%
-        </div>
-      </div>
-      <div class="sector-bar-container">
-        <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bullish" style="width: 62.5048688065144%; left: 50%;"></div>
-      </div>
-      <div class="sector-detail">
-        <div class="sector-us-label">米: キャタピラー・ディアー</div>
-        <div class="sector-jp-stocks">日: フジクラ、住友電工、古河電工</div>
-        <div class="sector-action">→ <b class="dir-bullish">買い目線</b></div>
-      </div>
-      <div class="sector-note">インフラ投資テーマでCAT・DEと一緒に動く傾向。PDFでは「電線3種」としてコマツとセットで語られる</div>
-    </div>
-    
-    <div class="sector-card">
-      <div class="sector-header">
-        <div class="sector-title">
-          ▼ <b>通信（配当ディフェンシブ）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.23">✓ 検証済</span>
+          ▼ <b>軍需・防衛</b> <span class="vbadge vbadge-weak" title="実測r=+0.30">△ 弱連動</span>
         </div>
         <div class="sector-avg dir-bearish">
-          -1.69%
+          -1.41%
         </div>
       </div>
       <div class="sector-bar-container">
         <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-bearish" style="width: 56.17719787929711%; left: -6.177197879297111%;"></div>
-      </div>
-      <div class="sector-detail">
-        <div class="sector-us-label">米: ベライゾン・AT&T</div>
-        <div class="sector-jp-stocks">日: KDDI、NTT、ソフトバンク</div>
-        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
-      </div>
-      <div class="sector-note">ディフェンシブ資金フロー時に連動。日本特有の材料（粉飾等）には非連動</div>
-    </div>
-    
-    <div class="sector-card">
-      <div class="sector-header">
-        <div class="sector-title">
-          ━ <b>生活防衛（配当王）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.26">✓ 検証済</span>
-        </div>
-        <div class="sector-avg dir-neutral">
-          -0.31%
-        </div>
-      </div>
-      <div class="sector-bar-container">
-        <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-neutral" style="width: 0%; left: 50%;"></div>
-      </div>
-      <div class="sector-detail">
-        <div class="sector-us-label">米: コカコーラ・P&G等</div>
-        <div class="sector-jp-stocks">日: 花王、味の素、明治HD、キッコーマン</div>
-        <div class="sector-action">→ <b class="dir-neutral">様子見目線</b></div>
-      </div>
-      <div class="sector-note">連動は弱い。配当ディフェンシブ資金フロー時のみ同方向</div>
-    </div>
-    
-    <div class="sector-card">
-      <div class="sector-header">
-        <div class="sector-title">
-          ━ <b>軍需・防衛</b> <span class="vbadge vbadge-weak" title="実測r=+0.30">△ 弱連動</span>
-        </div>
-        <div class="sector-avg dir-neutral">
-          +0.27%
-        </div>
-      </div>
-      <div class="sector-bar-container">
-        <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-neutral" style="width: 0%; left: 50%;"></div>
+        <div class="sector-bar bar-bearish" style="width: 46.89098530087203%; left: 3.109014699127968%;"></div>
       </div>
       <div class="sector-detail">
         <div class="sector-us-label">米: ロッキード・RTX等</div>
         <div class="sector-jp-stocks">日: 三菱重工業、IHI、川崎重工業</div>
-        <div class="sector-action">→ <b class="dir-neutral">様子見目線</b></div>
+        <div class="sector-action">→ <b class="dir-bearish">やや売り目線</b></div>
       </div>
       <div class="sector-note">地政学リスク連動。戦争懸念時の強い順張りセクター</div>
     </div>
@@ -719,10 +679,52 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ━ <b>エネルギー（原油）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.42">✓ 検証済</span>
+          ▼ <b>エネルギー（原油）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.42">✓ 検証済</span>
+        </div>
+        <div class="sector-avg dir-bearish">
+          -1.05%
+        </div>
+      </div>
+      <div class="sector-bar-container">
+        <div class="sector-bar-center"></div>
+        <div class="sector-bar bar-bearish" style="width: 35.13936499863066%; left: 14.860635001369339%;"></div>
+      </div>
+      <div class="sector-detail">
+        <div class="sector-us-label">米: エクソン・シェブロン等</div>
+        <div class="sector-jp-stocks">日: INPEX、ENEOS、出光興産、コスモエネルギー</div>
+        <div class="sector-action">→ <b class="dir-bearish">やや売り目線</b></div>
+      </div>
+      <div class="sector-note">原油先物・XOM・CVXが上げればINPEX等は高確率で連動</div>
+    </div>
+    
+    <div class="sector-card">
+      <div class="sector-header">
+        <div class="sector-title">
+          ▼ <b>生活防衛（配当王）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.26">✓ 検証済</span>
+        </div>
+        <div class="sector-avg dir-bearish">
+          -0.86%
+        </div>
+      </div>
+      <div class="sector-bar-container">
+        <div class="sector-bar-center"></div>
+        <div class="sector-bar bar-bearish" style="width: 28.82004192927917%; left: 21.17995807072083%;"></div>
+      </div>
+      <div class="sector-detail">
+        <div class="sector-us-label">米: コカコーラ・P&G等</div>
+        <div class="sector-jp-stocks">日: 花王、味の素、明治HD、キッコーマン</div>
+        <div class="sector-action">→ <b class="dir-bearish">やや売り目線</b></div>
+      </div>
+      <div class="sector-note">連動は弱い。配当ディフェンシブ資金フロー時のみ同方向</div>
+    </div>
+    
+    <div class="sector-card">
+      <div class="sector-header">
+        <div class="sector-title">
+          ━ <b>通信（配当ディフェンシブ）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.23">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-neutral">
-          -0.05%
+          -0.41%
         </div>
       </div>
       <div class="sector-bar-container">
@@ -730,11 +732,11 @@ section > h2.section-title {
         <div class="sector-bar bar-neutral" style="width: 0%; left: 50%;"></div>
       </div>
       <div class="sector-detail">
-        <div class="sector-us-label">米: エクソン・シェブロン等</div>
-        <div class="sector-jp-stocks">日: INPEX、ENEOS、出光興産、コスモエネルギー</div>
+        <div class="sector-us-label">米: ベライゾン・AT&T</div>
+        <div class="sector-jp-stocks">日: KDDI、NTT、ソフトバンク</div>
         <div class="sector-action">→ <b class="dir-neutral">様子見目線</b></div>
       </div>
-      <div class="sector-note">原油先物・XOM・CVXが上げればINPEX等は高確率で連動</div>
+      <div class="sector-note">ディフェンシブ資金フロー時に連動。日本特有の材料（粉飾等）には非連動</div>
     </div>
     
       </div>
@@ -746,20 +748,20 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ━ <b>海運・物流</b> <span class="vbadge vbadge-contradicted" title="実測r=-0.14">✗ 連動低</span>
+          ▼ <b>海運・物流</b> <span class="vbadge vbadge-contradicted" title="実測r=-0.14">✗ 連動低</span>
         </div>
-        <div class="sector-avg dir-neutral">
-          -0.48%
+        <div class="sector-avg dir-bearish">
+          -3.17%
         </div>
       </div>
       <div class="sector-bar-container">
         <div class="sector-bar-center"></div>
-        <div class="sector-bar bar-neutral" style="width: 0%; left: 50%;"></div>
+        <div class="sector-bar bar-bearish" style="width: 100%; left: -50%;"></div>
       </div>
       <div class="sector-detail">
         <div class="sector-us-label">米: UPS・FedEx</div>
         <div class="sector-jp-stocks">日: 日本郵船、商船三井、川崎汽船</div>
-        <div class="sector-action">→ <b class="dir-neutral">様子見目線</b></div>
+        <div class="sector-action">→ <b class="dir-bearish">売り目線</b></div>
       </div>
       <div class="sector-note">連動は弱め。海運は日本独自の材料（海峡・BDI）の影響が大きい</div>
     </div>
@@ -793,6 +795,16 @@ section > h2.section-title {
           </tr>
         </thead>
         <tbody>
+        <tr>
+          <td>12/11(金)</td>
+          <td><span class="hist-badge hist-handsoff">⏸️ 初心者手出し無用</span></td>
+          <td class="num"><span style="color: var(--muted);">低</span></td>
+          <td class="num">-3.03%</td>
+          <td class="num">-3.13%</td>
+          <td class="num">-4.69%</td>
+          <td class="num">+645</td>
+        </tr>
+        
         <tr>
           <td>12/10(木)</td>
           <td><span class="hist-badge hist-handsoff">⏸️ 初心者手出し無用</span></td>
@@ -831,16 +843,6 @@ section > h2.section-title {
           <td class="num">-0.77%</td>
           <td class="num">-6.40%</td>
           <td class="num">+210</td>
-        </tr>
-        
-        <tr>
-          <td>12/4(金)</td>
-          <td><span class="hist-badge hist-buy">📈 買いポジ主体</span></td>
-          <td class="num"><span style="color: var(--muted);">高</span></td>
-          <td class="num">+0.34%</td>
-          <td class="num">-0.20%</td>
-          <td class="num">+3.90%</td>
-          <td class="num">+1,157</td>
         </tr>
         </tbody>
       </table>
