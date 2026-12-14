@@ -209,16 +209,16 @@ table.lv .num { text-align: right; }
 <div class="container" style="max-width: 760px;">
   <header>
     <h1>ソフトバンクG <span class="focus-code">9984</span></h1>
-    <div class="header-right"><a class="back" href="../index.html">← 今日の判定に戻る</a><div class="timestamp">2026-12-11 20:45 JST</div></div>
+    <div class="header-right"><a class="back" href="../index.html">← 今日の判定に戻る</a><div class="timestamp">2026-12-14 18:40 JST</div></div>
   </header>
 
   <div class="box">
     <h2>🎯 今日の作戦（100株・入る前に決める）</h2>
-    <div class="note">今日の方針：<b>初心者手出し無用</b>　この銘柄の寄り前予測：<span class="dir bearish">▼ 売り寄り</span></div>
+    <div class="note">今日の方針：<b>買いポジ主体</b>　この銘柄の寄り前予測：<span class="dir bullish">▲ 買い寄り</span></div>
     
-    <div class="big"><span class="stop">損切り -5,000円</span>（50円幅）　<span class="take">利確 +7,500円</span>（75円幅）</div><div class="note">⚠️ 9時台の値幅に比べて損切り（上限 -5,000円）が近い。普段の上下で引っかかりやすい</div>
+    <div class="big"><span class="stop">損切り -5,000円</span>（50円幅）　<span class="take">利確 +7,500円</span>（75円幅）</div>
     <div class="note muted">向きは 9:10 に決める（下の「9:10 の確認」）。買い・売りの両方の形。入った値段（寄り値など）を0として見る。</div>
-    <svg viewBox="0 0 360 214" class="chart ruler" role="img" aria-label="損切り・利確の物差し"><text x="16" y="22" class="t-label">買いで入ったとき</text><line x1="147.2" x2="16.0" y1="52" y2="52" class="r-stop"/><line x1="147.2" x2="344.0" y1="52" y2="52" class="r-take"/><circle cx="147.2" cy="52" r="6" class="r-entry"/><text x="147.2" y="40" class="t-entry" text-anchor="middle">▼入った値段</text><text x="16.0" y="76" class="r-stop-t" text-anchor="start">損切り -50円</text><text x="344.0" y="76" class="r-take-t" text-anchor="end">利確 +75円</text><text x="16" y="100" class="t-label">売りで入ったとき</text><line x1="212.8" x2="344.0" y1="130" y2="130" class="r-stop"/><line x1="212.8" x2="16.0" y1="130" y2="130" class="r-take"/><circle cx="212.8" cy="130" r="6" class="r-entry"/><text x="212.8" y="118" class="t-entry" text-anchor="middle">▼入った値段</text><text x="344.0" y="154" class="r-stop-t" text-anchor="end">損切り +50円</text><text x="16.0" y="154" class="r-take-t" text-anchor="start">利確 -75円</text><rect x="16" y="174" width="328.0" height="12" class="band"/><text x="16" y="204" class="t-muted">黄色＝9時台にふつう動く幅 約205円（同じ縮尺）</text></svg>
+    <svg viewBox="0 0 360 214" class="chart ruler" role="img" aria-label="損切り・利確の物差し"><text x="16" y="22" class="t-label">買いで入ったとき</text><line x1="147.2" x2="16.0" y1="52" y2="52" class="r-stop"/><line x1="147.2" x2="344.0" y1="52" y2="52" class="r-take"/><circle cx="147.2" cy="52" r="6" class="r-entry"/><text x="147.2" y="40" class="t-entry" text-anchor="middle">▼入った値段</text><text x="16.0" y="76" class="r-stop-t" text-anchor="start">損切り -50円</text><text x="344.0" y="76" class="r-take-t" text-anchor="end">利確 +75円</text><text x="16" y="100" class="t-label">売りで入ったとき</text><line x1="212.8" x2="344.0" y1="130" y2="130" class="r-stop"/><line x1="212.8" x2="16.0" y1="130" y2="130" class="r-take"/><circle cx="212.8" cy="130" r="6" class="r-entry"/><text x="212.8" y="118" class="t-entry" text-anchor="middle">▼入った値段</text><text x="344.0" y="154" class="r-stop-t" text-anchor="end">損切り +50円</text><text x="16.0" y="154" class="r-take-t" text-anchor="start">利確 -75円</text><rect x="16" y="174" width="328.0" height="12" class="band"/><text x="16" y="204" class="t-muted">黄色＝9時台にふつう動く幅 約176円（同じ縮尺）</text></svg>
   </div>
 
   <div class="box" id="openbox">
@@ -227,12 +227,12 @@ table.lv .num { text-align: right; }
       <label>始値（寄り値）<input id="op-price" type="number" inputmode="decimal" step="1" placeholder="寄ったら入力"></label>
     </div>
     <div id="op-out" class="muted note">始値を入れると、ここに図が出ます。</div>
-    <div class="note muted">寄りから10:00までに動いた幅（51日分・売買代金上位20銘柄・5分足60日（VIX は日足2年））の中央値と80%点を、1日の目安 約327円に掛けたもの。上と下はそれぞれ別に数えている（両方に動く日もある）。</div>
-    <div class="note"><b>9:10 の確認</b><ul style="margin: 4px 0; padding-left: 18px;"><li>最初の10分（9:00〜9:10）の値幅が約74円より小さい日：9:10 に順張り +0.10R・逆張り -0.08R で、はっきりした差はない</li><li>最初の10分（9:00〜9:10）の値幅が約100円より大きい日：9:10 に順張り -0.00R・逆張り +0.07R で、はっきりした差はない</li></ul></div>
+    <div class="note muted">寄りから10:00までに動いた幅（50日分・売買代金上位20銘柄・5分足60日（VIX は日足2年））の中央値と80%点を、1日の目安 約307円に掛けたもの。上と下はそれぞれ別に数えている（両方に動く日もある）。</div>
+    <div class="note"><b>9:10 の確認</b><ul style="margin: 4px 0; padding-left: 18px;"><li>最初の10分（9:00〜9:10）の値幅が約69円より小さい日：9:10 に順張り +0.05R・逆張り -0.03R で、はっきりした差はない</li><li>最初の10分（9:00〜9:10）の値幅が約95円より大きい日：9:10 に順張り +0.02R・逆張り +0.06R で、はっきりした差はない</li></ul></div>
   </div>
 <script>
 (function () {
-  var C = {"code": "9984", "D": 326.6, "ex": {"up_med": 0.3326201631996081, "up_p80": 0.684312450051513, "down_med": 0.29299307241430284, "down_p80": 0.5148486413371683, "n": 51}, "levels": [{"price": 3500.0, "kind": "キリ（大）"}, {"price": 3600.0, "kind": "キリ"}, {"price": 3634.0, "kind": "前日高値"}, {"price": 3400.0, "kind": "キリ"}, {"price": 3397.0, "kind": "前日安値"}, {"price": 3344.32, "kind": "25日線"}], "pc": 3458.0};
+  var C = {"code": "9984", "D": 306.54, "ex": {"up_med": 0.30074321874018994, "up_p80": 0.5636492346568168, "down_med": 0.2949717379703435, "down_p80": 0.5319290292100406, "n": 50}, "levels": [{"price": 3331.0, "kind": "前日高値"}, {"price": 3400.0, "kind": "キリ"}, {"price": 3500.0, "kind": "キリ（大）"}, {"price": 3317.84, "kind": "25日線"}, {"price": 3300.0, "kind": "キリ"}, {"price": 3137.0, "kind": "前日安値"}], "pc": 3318.0};
   var $ = function (id) { return document.getElementById(id); };
   function today() { var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   var KEY = "daytrade-open-" + today() + "-" + C.code;
@@ -290,7 +290,7 @@ table.lv .num { text-align: right; }
     <h2>⏱️ 場中モード（入ったらここに入力）</h2>
     <div class="live-status" id="lv-status"></div>
     <div class="live-row">
-      <label>入った値段<input id="lv-entry" type="number" inputmode="decimal" step="1" value="3458"></label>
+      <label>入った値段<input id="lv-entry" type="number" inputmode="decimal" step="1" value="3318"></label>
       <div class="seg" role="group" aria-label="売買">
         <button type="button" id="lv-buy" class="on">買い</button>
         <button type="button" id="lv-sell" class="">売り</button>
@@ -395,10 +395,10 @@ table.lv .num { text-align: right; }
 
   <div class="box">
     <h2>📈 上値・下値の目安（直近10日の日足）</h2>
-    <svg viewBox="0 0 430 400" class="chart" role="img" aria-label="日足と上値・下値の目安"><clipPath id="plot"><rect x="0" y="18" width="270" height="362"/></clipPath><line x1="6" x2="270" y1="380.0" y2="380.0" class="grid"/><line x1="6" x2="270" y1="289.5" y2="289.5" class="grid"/><line x1="6" x2="270" y1="199.0" y2="199.0" class="grid"/><line x1="6" x2="270" y1="108.5" y2="108.5" class="grid"/><line x1="6" x2="270" y1="18.0" y2="18.0" class="grid"/><g clip-path="url(#plot)"><line x1="17.5" x2="17.5" y1="370.2" y2="455.4" class="c-up-w"/><rect x="10.6" y="378.8" width="13.8" height="46.8" class="c-up"/><line x1="40.5" x2="40.5" y1="314.2" y2="375.0" class="c-up-w"/><rect x="33.6" y="338.8" width="13.8" height="5.4" class="c-up"/><line x1="63.5" x2="63.5" y1="236.7" y2="316.5" class="c-up-w"/><rect x="56.6" y="282.7" width="13.8" height="31.5" class="c-up"/><line x1="86.5" x2="86.5" y1="211.8" y2="328.8" class="c-down-w"/><rect x="79.6" y="229.0" width="13.8" height="92.1" class="c-down"/><line x1="109.5" x2="109.5" y1="199.5" y2="316.5" class="c-up-w"/><rect x="102.6" y="216.0" width="13.8" height="82.9" class="c-up"/><line x1="132.5" x2="132.5" y1="18.0" y2="350.6" class="c-down-w"/><rect x="125.6" y="201.0" width="13.8" height="107.0" class="c-down"/><line x1="155.5" x2="155.5" y1="283.5" y2="348.7" class="c-down-w"/><rect x="148.6" y="319.2" width="13.8" height="5.0" class="c-down"/><line x1="178.5" x2="178.5" y1="231.7" y2="380.0" class="c-up-w"/><rect x="171.6" y="234.0" width="13.8" height="138.9" class="c-up"/><line x1="201.5" x2="201.5" y1="215.6" y2="283.1" class="c-up-w"/><rect x="194.6" y="257.8" width="13.8" height="18.4" class="c-up"/><line x1="224.5" x2="224.5" y1="129.7" y2="220.6" class="c-down-w"/><rect x="217.6" y="185.7" width="13.8" height="11.5" class="c-down"/></g><text x="6" y="396" class="t-muted">11/27</text><text x="236" y="396" class="t-muted" text-anchor="end">12/10</text><rect x="242" y="157.9" width="28" height="78.6" class="band"/><text x="256.0" y="12" class="t-muted" text-anchor="middle">今日</text><line x1="6" x2="270" y1="197.2" y2="197.2" class="pc"/><line x1="6" x2="270" y1="129.7" y2="129.7" class="lv-up"/><text x="276" y="133.7" class="lv-up-t">3,634 前日高値</text><line x1="6" x2="270" y1="142.7" y2="142.7" class="lv-up"/><text x="276" y="146.7" class="lv-up-t">3,600 キリ</text><line x1="6" x2="270" y1="181.1" y2="181.1" class="lv-up"/><text x="276" y="185.1" class="lv-up-t">3,500 キリ（大）</text><line x1="6" x2="270" y1="219.4" y2="219.4" class="lv-down"/><text x="276" y="223.4" class="lv-down-t">3,400 キリ</text><line x1="6" x2="270" y1="220.6" y2="220.6" class="lv-down"/><text x="276" y="236.4" class="lv-down-t">3,397 前日安値</text><line x1="6" x2="270" y1="240.8" y2="240.8" class="lv-down"/><text x="276" y="249.4" class="lv-down-t">3,344 25日線</text><text x="276" y="201.2" class="pc-t">3,458 前日終値</text></svg>
+    <svg viewBox="0 0 430 400" class="chart" role="img" aria-label="日足と上値・下値の目安"><clipPath id="plot"><rect x="0" y="18" width="270" height="362"/></clipPath><line x1="6" x2="270" y1="380.0" y2="380.0" class="grid"/><line x1="6" x2="270" y1="289.5" y2="289.5" class="grid"/><line x1="6" x2="270" y1="199.0" y2="199.0" class="grid"/><line x1="6" x2="270" y1="108.5" y2="108.5" class="grid"/><line x1="6" x2="270" y1="18.0" y2="18.0" class="grid"/><g clip-path="url(#plot)"><line x1="17.5" x2="17.5" y1="286.0" y2="369.6" class="c-up-w"/><rect x="10.6" y="319.7" width="13.8" height="7.4" class="c-up"/><line x1="40.5" x2="40.5" y1="179.5" y2="289.2" class="c-up-w"/><rect x="33.6" y="242.8" width="13.8" height="43.2" class="c-up"/><line x1="63.5" x2="63.5" y1="145.2" y2="306.0" class="c-down-w"/><rect x="56.6" y="168.9" width="13.8" height="126.5" class="c-down"/><line x1="86.5" x2="86.5" y1="128.4" y2="289.2" class="c-up-w"/><rect x="79.6" y="151.0" width="13.8" height="113.9" class="c-up"/><line x1="109.5" x2="109.5" y1="-121.0" y2="336.1" class="c-down-w"/><rect x="102.6" y="130.5" width="13.8" height="147.1" class="c-down"/><line x1="132.5" x2="132.5" y1="243.8" y2="333.4" class="c-down-w"/><rect x="125.6" y="292.8" width="13.8" height="6.9" class="c-down"/><line x1="155.5" x2="155.5" y1="172.6" y2="376.4" class="c-up-w"/><rect x="148.6" y="175.8" width="13.8" height="190.8" class="c-up"/><line x1="178.5" x2="178.5" y1="150.5" y2="243.3" class="c-up-w"/><rect x="171.6" y="208.5" width="13.8" height="25.3" class="c-up"/><line x1="201.5" x2="201.5" y1="32.4" y2="157.4" class="c-down-w"/><rect x="194.6" y="109.4" width="13.8" height="15.8" class="c-down"/><line x1="224.5" x2="224.5" y1="192.1" y2="294.4" class="c-up-w"/><rect x="217.6" y="199.0" width="13.8" height="94.9" class="c-up"/></g><text x="6" y="396" class="t-muted">11/30</text><text x="236" y="396" class="t-muted" text-anchor="end">12/11</text><rect x="242" y="152.7" width="28" height="92.7" class="band"/><text x="256.0" y="12" class="t-muted" text-anchor="middle">今日</text><line x1="6" x2="270" y1="199.0" y2="199.0" class="pc"/><line x1="6" x2="270" y1="103.0" y2="103.0" class="lv-up"/><text x="276" y="107.0" class="lv-up-t">3,500 キリ（大）</text><line x1="6" x2="270" y1="155.8" y2="155.8" class="lv-up"/><text x="276" y="159.8" class="lv-up-t">3,400 キリ</text><line x1="6" x2="270" y1="192.1" y2="192.1" class="lv-up"/><text x="276" y="196.1" class="lv-up-t">3,331 前日高値</text><line x1="6" x2="270" y1="199.1" y2="199.1" class="lv-down"/><text x="276" y="222.1" class="lv-down-t">3,318 25日線</text><line x1="6" x2="270" y1="208.5" y2="208.5" class="lv-down"/><text x="276" y="235.1" class="lv-down-t">3,300 キリ</text><line x1="6" x2="270" y1="294.4" y2="294.4" class="lv-down"/><text x="276" y="298.4" class="lv-down-t">3,137 前日安値</text><text x="276" y="209.1" class="pc-t">3,318 前日終値</text></svg>
     <div class="note muted">黄色の帯＝今日の9時台にふつう動く幅を、前日終値の上下に置いたもの。赤い点線＝上値の目安、緑の点線＝下値の目安。</div>
     <table class="lv"><thead><tr><th></th><th>水準</th><th class="num">値段</th><th class="num">終値から</th><th class="num">100株で</th></tr></thead>
-      <tbody><tr><td class="lv-up-t">上値</td><td>キリ（大）</td><td class="num">3,500円</td><td class="num">+42円</td><td class="num">+4,200円</td></tr><tr><td class="lv-up-t">上値</td><td>キリ</td><td class="num">3,600円</td><td class="num">+142円</td><td class="num">+14,200円</td></tr><tr><td class="lv-up-t">上値</td><td>前日高値</td><td class="num">3,634円</td><td class="num">+176円</td><td class="num">+17,600円</td></tr><tr><td class="lv-down-t">下値</td><td>キリ</td><td class="num">3,400円</td><td class="num">-58円</td><td class="num">-5,800円</td></tr><tr><td class="lv-down-t">下値</td><td>前日安値</td><td class="num">3,397円</td><td class="num">-61円</td><td class="num">-6,100円</td></tr><tr><td class="lv-down-t">下値</td><td>25日線</td><td class="num">3,344円</td><td class="num">-114円</td><td class="num">-11,368円</td></tr></tbody></table>
+      <tbody><tr><td class="lv-up-t">上値</td><td>前日高値</td><td class="num">3,331円</td><td class="num">+13円</td><td class="num">+1,300円</td></tr><tr><td class="lv-up-t">上値</td><td>キリ</td><td class="num">3,400円</td><td class="num">+82円</td><td class="num">+8,200円</td></tr><tr><td class="lv-up-t">上値</td><td>キリ（大）</td><td class="num">3,500円</td><td class="num">+182円</td><td class="num">+18,200円</td></tr><tr><td class="lv-down-t">下値</td><td>25日線</td><td class="num">3,318円</td><td class="num">-0円</td><td class="num">-16円</td></tr><tr><td class="lv-down-t">下値</td><td>キリ</td><td class="num">3,300円</td><td class="num">-18円</td><td class="num">-1,800円</td></tr><tr><td class="lv-down-t">下値</td><td>前日安値</td><td class="num">3,137円</td><td class="num">-181円</td><td class="num">-18,100円</td></tr></tbody></table>
     <div class="note muted">検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う</div>
   </div>
 
@@ -407,49 +407,36 @@ table.lv .num { text-align: right; }
     
           <div class="focus-range">
             <div class="focus-range-title">今日の値幅の目安（高値−安値・直近10日平均）</div>
-            <div class="focus-range-main">約327円<span class="lot">100株で約32,660円</span></div>
-            <div class="focus-range-sub">荒れた日（5日に1日）は約439円まで（100株で約43,917円）</div>
+            <div class="focus-range-main">約307円<span class="lot">100株で約30,654円</span></div>
+            <div class="focus-range-sub">荒れた日（5日に1日）は約412円まで（100株で約41,219円）</div>
             <div class="focus-range-sub">損切り-5,000円（50円幅）は値幅の約2割</div>
-            <div class="focus-range-sub high">最近の値幅はいつもより大きい（普段の1.8倍）</div>
-            <div class="focus-range-sub"><b>9時台の目安：100株で約20,474円</b>（荒れた日は約28,035円）</div><div class="focus-range-sub">9:10の確認：最初の10分で約14,697円（100株）以上動いたら、9時台は約26,276円まで広がりやすい</div>
+            <div class="focus-range-sub high">最近の値幅はいつもより大きい（普段の1.7倍）</div>
+            <div class="focus-range-sub"><b>9時台の目安：100株で約17,578円</b>（荒れた日は約24,823円）</div><div class="focus-range-sub">9:10の確認：最初の10分で約13,794円（100株）以上動いたら、9時台は約24,667円まで広がりやすい</div>
             <div class="focus-range-sub">次の決算：02/11</div>
-            <div class="focus-foot">検証（232日）: 直近10日の平均で翌日の値幅を予測 r=+0.32／予測以内に収まった日 55%</div>
+            <div class="focus-foot">検証（232日）: 直近10日の平均で翌日の値幅を予測 r=+0.31／予測以内に収まった日 55%</div>
           </div>
-    <div class="note muted">米関連株の前日の動き：3%以上（値幅の目安はそのまま）</div><div class="note muted">検証（1191日）：米関連株が3%以上動いた翌日の値幅は目安の 1.06倍（238回）・1%未満の日は 0.97倍</div>
+    <div class="note muted">米関連株の前日の動き：1〜2%（値幅の目安はそのまま）</div><div class="note muted">検証（1191日）：米関連株が1〜2%動いた翌日の値幅は目安の 1.02倍（317回）・1%未満の日は 0.97倍</div>
   </div>
 
   <div class="box">
     <h2>🇺🇸 寄り前予測（米関連株）</h2>
-    <div class="note">米関連株の平均 -4.76%（Arm・NVIDIA・ナスダック100）</div>
-    <div class="focus-chips"><span class="focus-chip">ARM <span style="color: var(--short);">-5.6%</span></span><span class="focus-chip">NVDA <span style="color: var(--short);">-5.5%</span></span><span class="focus-chip">QQQ <span style="color: var(--short);">-3.2%</span></span></div>
-    <div class="note"><b>寄り（窓）</b>　寄りは安く始まりやすい（窓の連動：検証済み r=+0.70）</div>
-    <div class="note"><b>寄り後（〜引け）</b>　寄り後の方向は読めない（r=-0.11）。寄り値で飛びつかない</div>
-    <div class="note muted">検証（231日）: 窓 r=+0.70 ✅ 連動を確認 ／ 寄り後（〜引け） r=-0.11 ✗ 連動なし</div>
+    <div class="note">米関連株の平均 +2.00%（Arm・NVIDIA・ナスダック100）</div>
+    <div class="focus-chips"><span class="focus-chip">ARM <span style="color: var(--long);">+3.2%</span></span><span class="focus-chip">NVDA <span style="color: var(--long);">+1.6%</span></span><span class="focus-chip">QQQ <span style="color: var(--long);">+1.3%</span></span></div>
+    <div class="note"><b>寄り（窓）</b>　寄りは高く始まりやすい（窓の連動：検証済み r=+0.70）</div>
+    <div class="note"><b>寄り後（〜引け）</b>　寄り後の方向は読めない（r=-0.13）。寄り値で飛びつかない</div>
+    <div class="note muted">検証（231日）: 窓 r=+0.70 ✅ 連動を確認 ／ 寄り後（〜引け） r=-0.13 ✗ 連動なし</div>
   </div>
 
   <div class="box">
     <h2>📝 この銘柄の注意</h2>
-    <div class="note muted">・25日線乖離 +3.4%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）</div><div class="note info">・今週の週足：陽線（記事では手仕舞い売りに注意）。値幅の小さい週（記事では手仕舞いの力は弱め）。日経と向きがバラバラ：見送り候補（検証：金曜に今週と逆に動いた日 52%・395回／値幅の小さい週 54%・214回）</div><div class="note muted">・3月決算（中間 9月）。権利付き最終日・権利落ち日は上の警告に出る</div>
+    <div class="note muted">・25日線乖離 +0.0%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）</div><div class="note muted">・3月決算（中間 9月）。権利付き最終日・権利落ち日は上の警告に出る</div>
   </div>
 
-  <div class="box"><h2>⚠️ 今日の警告（全体）</h2>
-    <section>
-      <div class="warnings-wrap">
-        
-        <div class="warning-item" style="border-left-color: var(--accent); background: rgba(251, 191, 36, 0.08);">
-          <div style="font-size: 15px; margin-bottom: 4px; color: var(--accent); font-weight: 600;">📅 金曜 × 週足陰線 = ショートカバー買い警戒</div>
-          <div class="warning-message">今週の日経は陰線。金曜のショートカバーで後場上げの可能性。今朝の現対は今の向きと逆（記事では反転は弱まるとされる）。</div>
-          <div class="warning-action">→ 安易な売りポジ持ち越しに注意。後場の買い戻しに巻き込まれる懸念。</div>
-          <div class="warning-evidence">検証（時間外が逆向きの日・163回）：寄り→引けで今の向きと逆に動いた日 55%・平均 +0.14%</div>
-        </div>
-        
-      </div>
-    </section>
-    </div>
+  
 
   <div class="box">
     <h2>📌 今日のマイルール</h2>
-    <ul style="margin: 0; padding-left: 20px; font-size: 13px;"><li>フジクラ(5803)・SBG(9984) だけ。1回取れたら終える</li><li>逆行したら即損切り（-3,000〜5,000円）。粘らない</li><li>判定の確度が低い日。迷ったら見送り</li><li>09:10までは入らない。最初の10分の値幅が小さい日は、その向きに順張り（銘柄ページの「9:10 の確認」）</li><li>寄りから大きく動いた銘柄を、逆向きに拾わない（落ちるナイフを掴まない）</li><li>10:00前に「取引終了」を宣言する</li><li>1日 -10,000円 でその日は終了</li><li>株数は100株まで（200株以上は使わない）</li><li>2回続けて損切りしたら、その日は終了</li><li>触るのは フジクラ(5803)・SBG(9984) だけ。太陽誘電(6976)・イビデン(4062)・アドバンテスト(6857) と承認外の銘柄は触らない</li><li>試用：村田(6981) は 100株だけ・10:00前だけ・-5,000円で即損切り</li><li>注文画面で「日計り」になっているか毎回確認する</li></ul>
+    <ul style="margin: 0; padding-left: 20px; font-size: 13px;"><li>上げやすい地合いでも、寄りから下げている銘柄を買いで拾わない</li><li>逆行したら即損切り（-3,000〜5,000円）。粘らない</li><li>09:10までは入らない。最初の10分の値幅が小さい日は、その向きに順張り（銘柄ページの「9:10 の確認」）</li><li>寄りから大きく動いた銘柄を、逆向きに拾わない（落ちるナイフを掴まない）</li><li>10:00前に「取引終了」を宣言する</li><li>1日 -10,000円 でその日は終了</li><li>株数は100株まで（200株以上は使わない）</li><li>2回続けて損切りしたら、その日は終了</li><li>触るのは フジクラ(5803)・SBG(9984) だけ。太陽誘電(6976)・イビデン(4062)・アドバンテスト(6857) と承認外の銘柄は触らない</li><li>試用：村田(6981) は 100株だけ・10:00前だけ・-5,000円で即損切り</li><li>注文画面で「日計り」になっているか毎回確認する</li></ul>
   </div>
 </div>
 </body>
