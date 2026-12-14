@@ -720,7 +720,7 @@
     "verdict": "buy_bias",
     "verdict_label": "買いポジ主体",
     "confidence": "high",
-    "futures_diff": 391.44140625,
+    "futures_diff": 301.44140625,
     "nasdaq_pct": 1.0869006599213193,
     "dow_pct": -0.3147820476474439,
     "sox_pct": 4.239815350361398,
