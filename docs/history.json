@@ -720,10 +720,10 @@
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
     "confidence": "low",
-    "futures_diff": -383.55859375,
-    "nasdaq_pct": -0.02989757065480214,
-    "dow_pct": -0.7626278754998106,
-    "sox_pct": 0.3781480559152284,
+    "futures_diff": -358.55859375,
+    "nasdaq_pct": -0.11222482168713466,
+    "dow_pct": -1.0100528476222226,
+    "sox_pct": 0.5995375931413083,
     "warnings": []
   }
 ]

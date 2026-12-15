@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-16T00:39:53.388456+09:00",
+    "timestamp": "2026-12-16T00:59:31.445614+09:00",
     "nikkei": {
       "prev_close": 58683.55859375,
       "change_pct": 1.9438144910542077,
@@ -10,27 +10,27 @@
       "month_is_positive": false
     },
     "nikkei_futures": {
-      "price": 58300.0
+      "price": 58325.0
     },
     "etf_1570": {
       "prev_close": NaN
     },
     "us_markets": {
-      "nasdaq_change_pct": -0.02989757065480214,
-      "dow_change_pct": -0.7626278754998106,
-      "sox_change_pct": 0.3781480559152284,
-      "sp500_change_pct": -0.384846082539525,
-      "vix_change_pct": 0.12189670277480413
+      "nasdaq_change_pct": -0.11222482168713466,
+      "dow_change_pct": -1.0100528476222226,
+      "sox_change_pct": 0.5995375931413083,
+      "sp500_change_pct": -0.5493546749885669,
+      "vix_change_pct": 1.9504247473867586
     },
     "index_deviation": {
       "ナスダック": {
-        "dev": -3.6661401169200913,
-        "z": -1.1194411172111507,
+        "dev": -3.731083019617243,
+        "z": -1.1383285737729743,
         "date": "2026-12-15"
       },
       "SOX": {
-        "dev": -5.338567528945248,
-        "z": -0.8120627845408523,
+        "dev": -5.132015946187107,
+        "z": -0.7874086558301965,
         "date": "2026-12-15"
       },
       "日経平均": {
@@ -40,54 +40,54 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 161.93600463867188,
-      "usdjpy_change_pct": 0.3227780694687432,
-      "gold_price": 3712.5,
-      "gold_change_pct": 0.6206608233314093,
-      "oil_price": 76.4800033569336,
-      "oil_change_pct": -1.341580664562414
+      "usdjpy_price": 161.97799682617188,
+      "usdjpy_change_pct": 0.3518946479002194,
+      "gold_price": 3716.39990234375,
+      "gold_change_pct": 0.7263606889137852,
+      "oil_price": 76.20999908447266,
+      "oil_change_pct": -1.689883404698156
     },
     "us_sector_changes": {
-      "ADBE": -3.144920452958133,
-      "AMAT": -1.8383949069407324,
-      "AMD": -0.3157915654643517,
-      "ARM": 4.865042584981616,
-      "BA": 0.6780506500555061,
-      "CAT": 0.410559471716776,
-      "CL": -0.15643083411585046,
-      "COHR": -0.5433901093607085,
-      "COP": -0.10377365442769682,
-      "CRM": -1.5987871628039496,
-      "CVX": -1.074261194996906,
-      "DE": -2.2663391286123047,
-      "FDX": -0.5881286774253036,
-      "GLW": -0.19949820273534868,
-      "HON": -1.2981236052454492,
-      "INTU": -2.658840977614918,
-      "KLAC": -0.45454950428108765,
-      "KO": 0.18195244395808885,
-      "LITE": 2.5702164352007895,
-      "LMT": -0.7782930017534162,
-      "LRCX": -0.5157941010602407,
-      "MCD": -0.852108299620391,
-      "MSFT": 0.20317968944325582,
-      "NOC": -0.5866064116822334,
-      "NOW": -1.2278444049556358,
-      "NVDA": -2.4915076546055515,
-      "ORCL": 9.054056427652801,
-      "PG": -0.046318799495870255,
-      "QQQ": 0.021369067463372637,
-      "RTX": -0.19743517264977362,
-      "SNDK": -3.062644411963955,
-      "SOXX": 0.06184433416607238,
-      "STX": 0.8959237489569727,
-      "T": -0.6208398864082976,
-      "TMUS": -0.15536502847004474,
-      "UPS": -0.6123890860660897,
-      "VRT": 0.9555662242440865,
-      "VZ": -0.6077502638616727,
-      "WDC": 3.215469774727353,
-      "XOM": -1.4018350704756655
+      "ADBE": -3.381639058927388,
+      "AMAT": -1.6045982406426185,
+      "AMD": 0.07824004790775163,
+      "ARM": 5.279792359916979,
+      "BA": 0.3406756604394934,
+      "CAT": 0.36452506518387384,
+      "CL": -0.25028456074371874,
+      "COHR": -0.12097123658894038,
+      "COP": -0.26342636744887127,
+      "CRM": -1.6383023247530382,
+      "CVX": -1.4323482599958748,
+      "DE": -2.314251317219629,
+      "FDX": -0.6697267589937161,
+      "GLW": -0.1296730707411209,
+      "HON": -1.5479329299400546,
+      "INTU": -1.7731612899231863,
+      "KLAC": -0.3325919719824766,
+      "KO": -0.02140280745059897,
+      "LITE": 3.368401969979895,
+      "LMT": -1.1412277176075736,
+      "LRCX": -0.25790142292640983,
+      "MCD": -1.0729659060092045,
+      "MSFT": -0.1658122448048749,
+      "NOC": -0.3881669840479218,
+      "NOW": -1.2501583546959294,
+      "NVDA": -2.2973660444799537,
+      "ORCL": 8.468457830842402,
+      "PG": -0.18527519798349212,
+      "QQQ": -0.007119802314869972,
+      "RTX": -0.1706264784206324,
+      "SNDK": -2.3506944253906314,
+      "SOXX": 0.336268983102439,
+      "STX": 1.1203806979330544,
+      "T": -1.0195053682350186,
+      "TMUS": -0.17122472463735328,
+      "UPS": -0.6998752486104931,
+      "VRT": 1.2867815933098825,
+      "VZ": -1.1021834308226564,
+      "WDC": 3.694305904868189,
+      "XOM": -1.6531112018967953
     }
   },
   "warnings": [],
@@ -96,24 +96,24 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 161.93600463867188,
-        "change_pct": 0.3227780694687432,
+        "current": 161.97799682617188,
+        "change_pct": 0.3518946479002194,
         "direction": "up",
         "interpretation": "円安傾向 → 輸出株にやや追い風"
       },
       {
         "name": "ゴールド",
         "symbol": "XAU/USD",
-        "current": 3712.5,
-        "change_pct": 0.6206608233314093,
+        "current": 3716.39990234375,
+        "change_pct": 0.7263606889137852,
         "direction": "up",
         "interpretation": "ゴールド小幅上昇"
       },
       {
         "name": "WTI原油",
         "symbol": "CL",
-        "current": 76.4800033569336,
-        "change_pct": -1.341580664562414,
+        "current": 76.20999908447266,
+        "change_pct": -1.689883404698156,
         "direction": "down",
         "interpretation": "原油下落 → エネルギー株に逆風"
       }
@@ -127,26 +127,26 @@
     "us_indices": [
       {
         "name": "ナスダック",
-        "change_pct": -0.02989757065480214,
+        "change_pct": -0.11222482168713466,
         "direction": "neutral"
       },
       {
         "name": "ダウ",
-        "change_pct": -0.7626278754998106,
+        "change_pct": -1.0100528476222226,
         "direction": "bearish"
       },
       {
         "name": "SOX",
-        "change_pct": 0.3781480559152284,
+        "change_pct": 0.5995375931413083,
         "direction": "bullish"
       }
     ],
     "us_consensus_direction": "neutral",
-    "futures_diff": -383.55859375,
+    "futures_diff": -358.55859375,
     "futures_aligned": false,
     "reasons": [
-      "米指数に個体差あり（ナスダック=-0.03% / ダウ- / SOX+）",
-      "先物の方向性が不明確（現対-384円）",
+      "米指数に個体差あり（ナスダック=-0.11% / ダウ- / SOX+）",
+      "先物の方向性が不明確（現対-359円）",
       "→ 米指数の個体差が大きく、レンジ・優柔不断相場想定"
     ]
   },
@@ -156,8 +156,8 @@
     "usdjpy_direction": "bullish",
     "agreement_count": 3,
     "agreement_direction": "bearish",
-    "sp500_change_pct": -0.384846082539525,
-    "usdjpy_change_pct": 0.3227780694687432,
+    "sp500_change_pct": -0.5493546749885669,
+    "usdjpy_change_pct": 0.3518946479002194,
     "evidence": "検証（2022-12-23〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）"
   },
   "kiriban": {
@@ -173,13 +173,13 @@
       }
     },
     "sayatori_signal": {
-      "futures_price": 58300.0,
+      "futures_price": 58325.0,
       "spot_price": 58683.55859375,
-      "diff": -383.55859375,
-      "abs_diff": 383.55859375,
+      "diff": -358.55859375,
+      "abs_diff": 358.55859375,
       "direction": "neutral",
       "threshold": 1000,
-      "rationale": "現対-384円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
+      "rationale": "現対-359円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
     },
     "round_number_levels": {
       "current_price": 58683.55859375,
@@ -192,64 +192,9 @@
   },
   "sectors": [
     {
-      "sector_name": "半導体",
-      "us_label": "SOX指数（半導体）",
-      "us_avg_change_pct": -1.1232075464703928,
-      "direction": "bearish",
-      "signal_strength": "weak",
-      "jp_stocks": [
-        "東京エレクトロン",
-        "アドバンテスト",
-        "ディスコ",
-        "レーザーテック"
-      ],
-      "correlation_strength": "high",
-      "note": "SOX指数との連動が最も強いグループ（半導体カルテット）",
-      "rationale": "米SOX指数（半導体）が平均-1.12%。東京エレクトロン・アドバンテスト・ディスコ等はやや売り寄りで想定。",
-      "validation_verdict": "confirmed",
-      "validation_pearson_r": 0.40670833554261954,
-      "validation_label": "✅ 強連動を確認"
-    },
-    {
-      "sector_name": "建機",
-      "us_label": "キャタピラー・ディアー",
-      "us_avg_change_pct": -0.9278898284477644,
-      "direction": "bearish",
-      "signal_strength": "weak",
-      "jp_stocks": [
-        "コマツ",
-        "日立建機",
-        "クボタ"
-      ],
-      "correlation_strength": "high",
-      "note": "CAT・DEの動きから翌朝のコマツ方向が読みやすい",
-      "rationale": "米キャタピラー・ディアーが平均-0.93%。コマツ・日立建機・クボタ等はやや売り寄りで想定。",
-      "validation_verdict": "confirmed",
-      "validation_pearson_r": 0.41439183475855074,
-      "validation_label": "✅ 強連動を確認"
-    },
-    {
-      "sector_name": "電線（CAT連動系）",
-      "us_label": "キャタピラー・ディアー",
-      "us_avg_change_pct": -0.9278898284477644,
-      "direction": "bearish",
-      "signal_strength": "weak",
-      "jp_stocks": [
-        "フジクラ",
-        "住友電工",
-        "古河電工"
-      ],
-      "correlation_strength": "medium",
-      "note": "インフラ投資テーマでCAT・DEと一緒に動く傾向。PDFでは「電線3種」としてコマツとセットで語られる",
-      "rationale": "米キャタピラー・ディアーが平均-0.93%。フジクラ・住友電工・古河電工等はやや売り寄りで想定。",
-      "validation_verdict": "confirmed",
-      "validation_pearson_r": 0.3689825482894873,
-      "validation_label": "✅ 中程度の連動を確認"
-    },
-    {
       "sector_name": "エネルギー（原油）",
       "us_label": "エクソン・シェブロン等",
-      "us_avg_change_pct": -0.8599566399667561,
+      "us_avg_change_pct": -1.1162952764471805,
       "direction": "bearish",
       "signal_strength": "weak",
       "jp_stocks": [
@@ -260,15 +205,104 @@
       ],
       "correlation_strength": "high",
       "note": "原油先物・XOM・CVXが上げればINPEX等は高確率で連動",
-      "rationale": "米エクソン・シェブロン等が平均-0.86%。INPEX・ENEOS・出光興産等はやや売り寄りで想定。",
+      "rationale": "米エクソン・シェブロン等が平均-1.12%。INPEX・ENEOS・出光興産等はやや売り寄りで想定。",
       "validation_verdict": "confirmed",
       "validation_pearson_r": 0.42617878081564187,
       "validation_label": "✅ 強連動を確認"
     },
     {
+      "sector_name": "建機",
+      "us_label": "キャタピラー・ディアー",
+      "us_avg_change_pct": -0.9748631260178775,
+      "direction": "bearish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "コマツ",
+        "日立建機",
+        "クボタ"
+      ],
+      "correlation_strength": "high",
+      "note": "CAT・DEの動きから翌朝のコマツ方向が読みやすい",
+      "rationale": "米キャタピラー・ディアーが平均-0.97%。コマツ・日立建機・クボタ等はやや売り寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.41439183475855074,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "電線（CAT連動系）",
+      "us_label": "キャタピラー・ディアー",
+      "us_avg_change_pct": -0.9748631260178775,
+      "direction": "bearish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "フジクラ",
+        "住友電工",
+        "古河電工"
+      ],
+      "correlation_strength": "medium",
+      "note": "インフラ投資テーマでCAT・DEと一緒に動く傾向。PDFでは「電線3種」としてコマツとセットで語られる",
+      "rationale": "米キャタピラー・ディアーが平均-0.97%。フジクラ・住友電工・古河電工等はやや売り寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.3689825482894873,
+      "validation_label": "✅ 中程度の連動を確認"
+    },
+    {
+      "sector_name": "半導体",
+      "us_label": "SOX指数（半導体）",
+      "us_avg_change_pct": -0.8828435264247414,
+      "direction": "bearish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "東京エレクトロン",
+        "アドバンテスト",
+        "ディスコ",
+        "レーザーテック"
+      ],
+      "correlation_strength": "high",
+      "note": "SOX指数との連動が最も強いグループ（半導体カルテット）",
+      "rationale": "米SOX指数（半導体）が平均-0.88%。東京エレクトロン・アドバンテスト・ディスコ等はやや売り寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.40670833554261954,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "ストレージ半導体",
+      "us_label": "サンディスク等ストレージ",
+      "us_avg_change_pct": 0.8213307258035374,
+      "direction": "bullish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "キオクシア"
+      ],
+      "correlation_strength": "high",
+      "note": "キオクシアはサンディスクの動きに強く連動。半導体カルテットとは別扱いが鉄則",
+      "rationale": "米サンディスク等ストレージが平均+0.82%。キオクシア等はやや買い寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.44004850750698865,
+      "validation_label": "✅ 強連動を確認"
+    },
+    {
+      "sector_name": "通信（配当ディフェンシブ）",
+      "us_label": "ベライゾン・AT&T",
+      "us_avg_change_pct": -0.7643045078983427,
+      "direction": "bearish",
+      "signal_strength": "weak",
+      "jp_stocks": [
+        "KDDI",
+        "NTT",
+        "ソフトバンク"
+      ],
+      "correlation_strength": "medium",
+      "note": "ディフェンシブ資金フロー時に連動。日本特有の材料（粉飾等）には非連動",
+      "rationale": "米ベライゾン・AT&Tが平均-0.76%。KDDI・NTT・ソフトバンク等はやや売り寄りで想定。",
+      "validation_verdict": "confirmed",
+      "validation_pearson_r": 0.24831293679782585,
+      "validation_label": "✅ 中程度の連動を確認"
+    },
+    {
       "sector_name": "海運・物流",
       "us_label": "UPS・FedEx",
-      "us_avg_change_pct": -0.6002588817456966,
+      "us_avg_change_pct": -0.6848010038021046,
       "direction": "bearish",
       "signal_strength": "weak",
       "jp_stocks": [
@@ -278,35 +312,17 @@
       ],
       "correlation_strength": "low",
       "note": "連動は弱め。海運は日本独自の材料（海峡・BDI）の影響が大きい",
-      "rationale": "米UPS・FedExが平均-0.60%。日本郵船・商船三井・川崎汽船等はやや売り寄りで想定。",
+      "rationale": "米UPS・FedExが平均-0.68%。日本郵船・商船三井・川崎汽船等はやや売り寄りで想定。",
       "validation_verdict": "contradicted",
       "validation_pearson_r": -0.0665604876106869,
       "validation_label": "⚠️ 期待と逆方向の相関"
     },
     {
-      "sector_name": "通信（配当ディフェンシブ）",
-      "us_label": "ベライゾン・AT&T",
-      "us_avg_change_pct": -0.46131839291333837,
-      "direction": "neutral",
-      "signal_strength": "neutral",
-      "jp_stocks": [
-        "KDDI",
-        "NTT",
-        "ソフトバンク"
-      ],
-      "correlation_strength": "medium",
-      "note": "ディフェンシブ資金フロー時に連動。日本特有の材料（粉飾等）には非連動",
-      "rationale": "米ベライゾン・AT&Tが平均-0.46%。方向感なし、様子見。",
-      "validation_verdict": "confirmed",
-      "validation_pearson_r": 0.24831293679782585,
-      "validation_label": "✅ 中程度の連動を確認"
-    },
-    {
       "sector_name": "軍需・防衛",
       "us_label": "ロッキード・RTX等",
-      "us_avg_change_pct": -0.43648150825507326,
-      "direction": "neutral",
-      "signal_strength": "neutral",
+      "us_avg_change_pct": -0.5814556899153378,
+      "direction": "bearish",
+      "signal_strength": "weak",
       "jp_stocks": [
         "三菱重工業",
         "IHI",
@@ -314,31 +330,15 @@
       ],
       "correlation_strength": "high",
       "note": "地政学リスク連動。戦争懸念時の強い順張りセクター",
-      "rationale": "米ロッキード・RTX等が平均-0.44%。方向感なし、様子見。",
+      "rationale": "米ロッキード・RTX等が平均-0.58%。三菱重工業・IHI・川崎重工業等はやや売り寄りで想定。",
       "validation_verdict": "weak",
       "validation_pearson_r": 0.2765548615447216,
       "validation_label": "△ 期待より弱い連動"
     },
     {
-      "sector_name": "ストレージ半導体",
-      "us_label": "サンディスク等ストレージ",
-      "us_avg_change_pct": 0.3495830372401236,
-      "direction": "neutral",
-      "signal_strength": "neutral",
-      "jp_stocks": [
-        "キオクシア"
-      ],
-      "correlation_strength": "high",
-      "note": "キオクシアはサンディスクの動きに強く連動。半導体カルテットとは別扱いが鉄則",
-      "rationale": "米サンディスク等ストレージが平均+0.35%。方向感なし、様子見。",
-      "validation_verdict": "confirmed",
-      "validation_pearson_r": 0.44004850750698865,
-      "validation_label": "✅ 強連動を確認"
-    },
-    {
       "sector_name": "生活防衛（配当王）",
       "us_label": "コカコーラ・P&G等",
-      "us_avg_change_pct": -0.21822637231850572,
+      "us_avg_change_pct": -0.3824821180467536,
       "direction": "neutral",
       "signal_strength": "neutral",
       "jp_stocks": [
@@ -349,7 +349,7 @@
       ],
       "correlation_strength": "low",
       "note": "連動は弱い。配当ディフェンシブ資金フロー時のみ同方向",
-      "rationale": "米コカコーラ・P&G等が平均-0.22%。方向感なし、様子見。",
+      "rationale": "米コカコーラ・P&G等が平均-0.38%。方向感なし、様子見。",
       "validation_verdict": "confirmed",
       "validation_pearson_r": 0.25163337381480116,
       "validation_label": "✅ 想定より強い連動"
@@ -357,7 +357,7 @@
     {
       "sector_name": "SaaS・ソフトウェア",
       "us_label": "セールスフォース・MSFT等",
-      "us_avg_change_pct": 0.10447385312723674,
+      "us_avg_change_pct": 0.043230759622997494,
       "direction": "neutral",
       "signal_strength": "neutral",
       "jp_stocks": [
@@ -369,7 +369,7 @@
       ],
       "correlation_strength": "medium",
       "note": "「アメリカ下げ戦犯・ソフトウェアSaaS系」として頻出。下げ時の連動が特に強い",
-      "rationale": "米セールスフォース・MSFT等が平均+0.10%。方向感なし、様子見。",
+      "rationale": "米セールスフォース・MSFT等が平均+0.04%。方向感なし、様子見。",
       "validation_verdict": "confirmed",
       "validation_pearson_r": 0.4236886941192833,
       "validation_label": "✅ 中程度の連動を確認"
@@ -381,10 +381,10 @@
       "verdict": "hands_off",
       "verdict_label": "初心者手出し無用",
       "confidence": "low",
-      "futures_diff": -383.55859375,
-      "nasdaq_pct": -0.02989757065480214,
-      "dow_pct": -0.7626278754998106,
-      "sox_pct": 0.3781480559152284,
+      "futures_diff": -358.55859375,
+      "nasdaq_pct": -0.11222482168713466,
+      "dow_pct": -1.0100528476222226,
+      "sox_pct": 0.5995375931413083,
       "warnings": []
     },
     {
@@ -508,17 +508,17 @@
       "code": "5803",
       "name": "フジクラ",
       "us_label": "光ファイバー・AIデータセンター（コーニング・コヒレント・ルメンタム・バーティブ）",
-      "us_avg_change_pct": 0.6957235868372047,
+      "us_avg_change_pct": 1.101134813989929,
       "us_changes": {
-        "GLW": -0.19949820273534868,
-        "COHR": -0.5433901093607085,
-        "LITE": 2.5702164352007895,
-        "VRT": 0.9555662242440865
+        "GLW": -0.1296730707411209,
+        "COHR": -0.12097123658894038,
+        "LITE": 3.368401969979895,
+        "VRT": 1.2867815933098825
       },
-      "direction": "neutral",
-      "strength": "neutral",
-      "gap_text": "米関連株は小動き。寄りの方向感なし",
-      "intraday_text": "寄り後も手がかりなし",
+      "direction": "bullish",
+      "strength": "weak",
+      "gap_text": "寄りは高く始まりやすい（窓の連動：検証済み r=+0.68）",
+      "intraday_text": "寄り後の方向は読めない（r=+0.06）。寄り値で飛びつかない",
       "conflict_with_market": false,
       "conflict_text": "",
       "validation": {
@@ -701,10 +701,10 @@
         ]
       },
       "us_range": {
-        "bucket": "1%未満",
+        "bucket": "1〜2%",
         "multiplier": null,
-        "n": 364,
-        "evidence": "検証（1194日）：米関連株が1%未満動いた翌日の値幅は目安の 1.00倍（364回）・1%未満の日は 1.00倍",
+        "n": 294,
+        "evidence": "検証（1194日）：米関連株が1〜2%動いた翌日の値幅は目安の 0.98倍（294回）・1%未満の日は 1.00倍",
         "significant": false
       },
       "plan": {
@@ -779,11 +779,11 @@
       "code": "9984",
       "name": "ソフトバンクG",
       "us_label": "Arm・NVIDIA・ナスダック100",
-      "us_avg_change_pct": 0.7983013326131457,
+      "us_avg_change_pct": 0.9917688377073852,
       "us_changes": {
-        "ARM": 4.865042584981616,
-        "NVDA": -2.4915076546055515,
-        "QQQ": 0.021369067463372637
+        "ARM": 5.279792359916979,
+        "NVDA": -2.2973660444799537,
+        "QQQ": -0.007119802314869972
       },
       "direction": "neutral",
       "strength": "neutral",
@@ -1045,11 +1045,11 @@
       "code": "6981",
       "name": "村田製作所",
       "us_label": "半導体ETF・ナスダック100・NVIDIA（AIサーバー向け電子部品）",
-      "us_avg_change_pct": -0.8027647509920355,
+      "us_avg_change_pct": -0.6560722878974615,
       "us_changes": {
-        "SOXX": 0.06184433416607238,
-        "QQQ": 0.021369067463372637,
-        "NVDA": -2.4915076546055515
+        "SOXX": 0.336268983102439,
+        "QQQ": -0.007119802314869972,
+        "NVDA": -2.2973660444799537
       },
       "direction": "neutral",
       "strength": "neutral",
