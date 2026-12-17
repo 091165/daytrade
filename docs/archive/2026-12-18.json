@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-18T06:40:39.648459+09:00",
+    "timestamp": "2026-12-18T07:00:23.201529+09:00",
     "nikkei": {
       "prev_close": 58033.109375,
       "change_pct": -0.28368838120694795,
@@ -10,7 +10,7 @@
       "month_is_positive": false
     },
     "nikkei_futures": {
-      "price": 61020.0
+      "price": 60940.0
     },
     "etf_1570": {
       "prev_close": 55040.0
@@ -40,12 +40,12 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 161.53599548339844,
-      "usdjpy_change_pct": -0.15884728346907684,
-      "gold_price": 3719.5,
-      "gold_change_pct": 2.217762726420336,
-      "oil_price": 80.62000274658203,
-      "oil_change_pct": 2.910398921717383
+      "usdjpy_price": 161.56100463867188,
+      "usdjpy_change_pct": -0.14338978197849794,
+      "gold_price": 3716.0,
+      "gold_change_pct": 2.1215771720333176,
+      "oil_price": 80.56999969482422,
+      "oil_change_pct": 2.8465706678301395
     },
     "us_sector_changes": {
       "ADBE": 0.5812789030410492,
@@ -105,24 +105,24 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 161.53599548339844,
-        "change_pct": -0.15884728346907684,
+        "current": 161.56100463867188,
+        "change_pct": -0.14338978197849794,
         "direction": "flat",
         "interpretation": "変動なし"
       },
       {
         "name": "ゴールド",
         "symbol": "XAU/USD",
-        "current": 3719.5,
-        "change_pct": 2.217762726420336,
+        "current": 3716.0,
+        "change_pct": 2.1215771720333176,
         "direction": "up",
         "interpretation": "ゴールド上昇 → インフレ懸念 or リスクオフ。住友金属鉱山等の金鉱株に追い風"
       },
       {
         "name": "WTI原油",
         "symbol": "CL",
-        "current": 80.62000274658203,
-        "change_pct": 2.910398921717383,
+        "current": 80.56999969482422,
+        "change_pct": 2.8465706678301395,
         "direction": "up",
         "interpretation": "原油急騰 → リスクオフ懸念。エネルギー株（INPEX・ENEOS等）に追い風、他はリスクオフ警戒"
       }
@@ -151,11 +151,11 @@
       }
     ],
     "us_consensus_direction": "bullish",
-    "futures_diff": 2986.890625,
+    "futures_diff": 2906.890625,
     "futures_aligned": true,
     "reasons": [
       "米指数が揃って上げ（ナスダック, ダウ, SOX）",
-      "日経先物が米に追随（現対+2987円）",
+      "日経先物が米に追随（現対+2907円）",
       "→ 米日連動の上昇相場として買い目線"
     ]
   },
@@ -166,7 +166,7 @@
     "agreement_count": 5,
     "agreement_direction": "bullish",
     "sp500_change_pct": 3.1906719888291635,
-    "usdjpy_change_pct": -0.15884728346907684,
+    "usdjpy_change_pct": -0.14338978197849794,
     "evidence": "検証（2022-12-23〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 56%（手出し無用が 72% に増える）"
   },
   "kiriban": {
@@ -182,13 +182,13 @@
       }
     },
     "sayatori_signal": {
-      "futures_price": 61020.0,
+      "futures_price": 60940.0,
       "spot_price": 58033.109375,
-      "diff": 2986.890625,
-      "abs_diff": 2986.890625,
+      "diff": 2906.890625,
+      "abs_diff": 2906.890625,
       "direction": "short",
       "threshold": 1000,
-      "rationale": "現対+2,987円。先物が現物より2,987円高い。鞘が閉じる方向（先物売り）を朝一で狙う。"
+      "rationale": "現対+2,907円。先物が現物より2,907円高い。鞘が閉じる方向（先物売り）を朝一で狙う。"
     },
     "round_number_levels": {
       "current_price": 58033.109375,
@@ -390,7 +390,7 @@
       "verdict": "buy_bias",
       "verdict_label": "買いポジ主体",
       "confidence": "high",
-      "futures_diff": 2986.890625,
+      "futures_diff": 2906.890625,
       "nasdaq_pct": 4.143871809497401,
       "dow_pct": 2.2066906211368753,
       "sox_pct": 8.64579051503689,
@@ -482,16 +482,16 @@
       "decide_at": "09:10",
       "first10": {
         "5803": {
-          "small": 35.9,
-          "knife": 43.8
+          "small": 34.7,
+          "knife": 42.4
         },
         "9984": {
-          "small": 82.9,
-          "knife": 110.1
+          "small": 91.7,
+          "knife": 121.8
         },
         "6981": {
-          "small": 76.6,
-          "knife": 124.9
+          "small": 75.8,
+          "knife": 123.7
         }
       },
       "per_trade_stop_yen": 5000,
@@ -591,19 +591,19 @@
       "trial": false,
       "range": {
         "available": true,
-        "as_of": "2026-12-16",
-        "last_close": 2273.0,
+        "as_of": "2026-12-17",
+        "last_close": 2403.5,
         "window": 10,
-        "pred_pct": 6.973863060508665,
-        "pred_yen": 158.51590736536198,
-        "lot_yen": 15851.590736536198,
+        "pred_pct": 6.383943432201284,
+        "pred_yen": 153.43808039295786,
+        "lot_yen": 15343.808039295785,
         "shares": 100,
-        "rough_yen": 200.2374278451066,
-        "level": "high",
-        "level_text": "最近の値幅はいつもより大きい（普段の1.3倍）",
+        "rough_yen": 193.8231125319238,
+        "level": "normal",
+        "level_text": "最近の値幅は普段どおり",
         "stop_yen": 5000,
         "stop_width": 50.0,
-        "stop_frac": 0.3154257565125967,
+        "stop_frac": 0.3258643478330089,
         "validation": {
           "window": 10,
           "n": 232,
@@ -616,11 +616,11 @@
         "morning": {
           "available": true,
           "n": 57,
-          "morning_yen": 96.32619020230923,
-          "morning_lot_yen": 9632.619020230923,
-          "rough_lot_yen": 12001.477246972423,
-          "first5_lot_yen": 7133.215831441289,
-          "first5_morning_lot_yen": 12756.070003204635,
+          "morning_yen": 93.24052053742929,
+          "morning_lot_yen": 9324.05205374293,
+          "rough_lot_yen": 11617.02734609965,
+          "first5_lot_yen": 6904.713617683103,
+          "first5_morning_lot_yen": 12347.447818840183,
           "earnings_today": false,
           "earnings_ratio": 2.5714959079265585,
           "earnings_n": 8,
@@ -719,11 +719,11 @@
       },
       "plan": {
         "bracket": {
-          "stop_width": 32,
-          "target_width": 48,
-          "stop_yen": 3200,
-          "target_yen": 4800,
-          "morning_width": 96.32619020230923,
+          "stop_width": 31,
+          "target_width": 46,
+          "stop_yen": 3100,
+          "target_yen": 4600,
+          "morning_width": 93.24052053742929,
           "capped": false,
           "reachable": true,
           "skip": false,
@@ -732,49 +732,55 @@
         "levels": {
           "up": [
             {
-              "kind": "キリ",
-              "price": 2300.0,
-              "dist": 27.0,
+              "kind": "前日高値・5日高値",
+              "price": 2409.0,
+              "dist": 5.5,
               "side": "up"
             },
             {
-              "kind": "前日高値",
-              "price": 2328.0,
-              "dist": 55.0,
+              "kind": "25日線",
+              "price": 2428.56,
+              "dist": 25.059999999999945,
               "side": "up"
             },
             {
-              "kind": "キリ",
-              "price": 2400.0,
-              "dist": 127.0,
+              "kind": "キリ（大）",
+              "price": 2500.0,
+              "dist": 96.5,
               "side": "up"
             }
           ],
           "down": [
             {
               "kind": "キリ",
-              "price": 2200.0,
-              "dist": -73.0,
+              "price": 2400.0,
+              "dist": -3.5,
               "side": "down"
             },
             {
-              "kind": "前日安値・5日安値",
-              "price": 2170.5,
-              "dist": -102.5,
+              "kind": "前日安値",
+              "price": 2304.0,
+              "dist": -99.5,
+              "side": "down"
+            },
+            {
+              "kind": "キリ",
+              "price": 2300.0,
+              "dist": -103.5,
               "side": "down"
             }
           ]
         },
-        "prev_close": 2273.0,
+        "prev_close": 2403.5,
         "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
       },
       "notes": [
         {
-          "text": "25日線乖離 -7.5%・月足 陰線3本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "text": "25日線乖離 -1.0%・月足 陰線3本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
           "level": "muted"
         },
         {
-          "text": "今週の週足：陰線（記事では買い戻しに注意）。値幅の小さい週（記事では手仕舞いの力は弱め）（検証：金曜に今週と逆に動いた日 52%・396回／値幅の小さい週 63%・202回）",
+          "text": "今週の週足：陽線（記事では手仕舞い売りに注意）。値幅の小さい週（記事では手仕舞いの力は弱め）。日経と向きがバラバラ：見送り候補（検証：金曜に今週と逆に動いた日 52%・396回／値幅の小さい週 63%・202回）",
           "level": "info"
         },
         {
@@ -853,19 +859,19 @@
       "trial": false,
       "range": {
         "available": true,
-        "as_of": "2026-12-16",
-        "last_close": 3766.0,
+        "as_of": "2026-12-17",
+        "last_close": 4189.0,
         "window": 10,
-        "pred_pct": 9.724578821795374,
-        "pred_yen": 366.2276384288138,
-        "lot_yen": 36622.76384288138,
+        "pred_pct": 9.665128065807737,
+        "pred_yen": 404.87221467668616,
+        "lot_yen": 40487.22146766861,
         "shares": 100,
-        "rough_yen": 492.45828362639696,
+        "rough_yen": 544.4227988446983,
         "level": "high",
-        "level_text": "最近の値幅はいつもより大きい（普段の1.7倍）",
+        "level_text": "最近の値幅はいつもより大きい（普段の1.6倍）",
         "stop_yen": 5000,
         "stop_width": 50.0,
-        "stop_frac": 0.13652710705972249,
+        "stop_frac": 0.12349575541983755,
         "validation": {
           "window": 10,
           "n": 232,
@@ -878,11 +884,11 @@
         "morning": {
           "available": true,
           "n": 50,
-          "morning_yen": 210.00548891345994,
-          "morning_lot_yen": 21000.548891345996,
-          "rough_lot_yen": 29657.172936822382,
-          "first5_lot_yen": 16480.24372929662,
-          "first5_morning_lot_yen": 29471.019474018307,
+          "morning_yen": 232.16540334156065,
+          "morning_lot_yen": 23216.540334156063,
+          "rough_lot_yen": 32786.616923546884,
+          "first5_lot_yen": 18219.249660450878,
+          "first5_morning_lot_yen": 32580.820427469847,
           "earnings_today": false,
           "earnings_ratio": 1.473109142445237,
           "earnings_n": 8,
@@ -985,7 +991,7 @@
           "target_width": 75,
           "stop_yen": 5000,
           "target_yen": 7500,
-          "morning_width": 210.00548891345994,
+          "morning_width": 232.16540334156065,
           "capped": true,
           "reachable": true,
           "skip": false,
@@ -996,51 +1002,51 @@
         "levels": {
           "up": [
             {
-              "kind": "キリ",
-              "price": 3800.0,
-              "dist": 34.0,
+              "kind": "前日高値・5日高値・20日高値",
+              "price": 4190.0,
+              "dist": 1.0,
               "side": "up"
             },
             {
-              "kind": "前日高値・5日高値・20日高値",
-              "price": 3927.0,
-              "dist": 161.0,
+              "kind": "キリ",
+              "price": 4200.0,
+              "dist": 11.0,
               "side": "up"
             },
             {
               "kind": "キリ（大）",
-              "price": 4000.0,
-              "dist": 234.0,
+              "price": 4500.0,
+              "dist": 311.0,
               "side": "up"
             }
           ],
           "down": [
             {
               "kind": "キリ",
-              "price": 3700.0,
-              "dist": -66.0,
-              "side": "down"
-            },
-            {
-              "kind": "前日安値",
-              "price": 3514.0,
-              "dist": -252.0,
+              "price": 4100.0,
+              "dist": -89.0,
               "side": "down"
             },
             {
               "kind": "キリ（大）",
-              "price": 3500.0,
-              "dist": -266.0,
+              "price": 4000.0,
+              "dist": -189.0,
+              "side": "down"
+            },
+            {
+              "kind": "前日安値",
+              "price": 3846.0,
+              "dist": -343.0,
               "side": "down"
             }
           ]
         },
-        "prev_close": 3766.0,
+        "prev_close": 4189.0,
         "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
       },
       "notes": [
         {
-          "text": "25日線乖離 +13.6%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "text": "25日線乖離 +25.8%（+2σ以上）・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
           "level": "muted"
         },
         {
@@ -1123,19 +1129,19 @@
       "trial": true,
       "range": {
         "available": true,
-        "as_of": "2026-12-16",
-        "last_close": 5281.0,
+        "as_of": "2026-12-17",
+        "last_close": 5598.0,
         "window": 10,
-        "pred_pct": 6.403191744649112,
-        "pred_yen": 338.1525560349196,
-        "lot_yen": 33815.25560349196,
+        "pred_pct": 5.983447897825589,
+        "pred_yen": 334.95341332027647,
+        "lot_yen": 33495.341332027645,
         "shares": 100,
-        "rough_yen": 450.3144103547196,
+        "rough_yen": 446.05414368077396,
         "level": "normal",
         "level_text": "最近の値幅は普段どおり",
         "stop_yen": 5000,
         "stop_width": 50.0,
-        "stop_frac": 0.14786225656930035,
+        "stop_frac": 0.14927449015780261,
         "validation": {
           "window": 10,
           "n": 232,
@@ -1148,11 +1154,11 @@
         "morning": {
           "available": true,
           "n": 55,
-          "morning_yen": 225.8734190800159,
-          "morning_lot_yen": 22587.341908001592,
-          "rough_lot_yen": 27517.141409147804,
-          "first5_lot_yen": 15216.865021571382,
-          "first5_morning_lot_yen": 27211.76535678446,
+          "morning_yen": 223.73650989454535,
+          "morning_lot_yen": 22373.650989454534,
+          "rough_lot_yen": 27256.811386807858,
+          "first5_lot_yen": 15072.903599412442,
+          "first5_morning_lot_yen": 26954.32439015535,
           "earnings_today": false,
           "earnings_ratio": 3.2509465097969903,
           "earnings_n": 8,
@@ -1255,7 +1261,7 @@
           "target_width": 75,
           "stop_yen": 5000,
           "target_yen": 7500,
-          "morning_width": 225.8734190800159,
+          "morning_width": 223.73650989454535,
           "capped": true,
           "reachable": true,
           "skip": false,
@@ -1267,50 +1273,50 @@
           "up": [
             {
               "kind": "キリ",
-              "price": 5300.0,
-              "dist": 19.0,
-              "side": "up"
-            },
-            {
-              "kind": "前日高値",
-              "price": 5353.0,
-              "dist": 72.0,
+              "price": 5600.0,
+              "dist": 2.0,
               "side": "up"
             },
             {
               "kind": "キリ",
-              "price": 5400.0,
-              "dist": 119.0,
+              "price": 5700.0,
+              "dist": 102.0,
+              "side": "up"
+            },
+            {
+              "kind": "キリ",
+              "price": 5800.0,
+              "dist": 202.0,
               "side": "up"
             }
           ],
           "down": [
             {
-              "kind": "25日線",
-              "price": 5248.48,
-              "dist": -32.52000000000044,
+              "kind": "キリ",
+              "price": 5500.0,
+              "dist": -98.0,
               "side": "down"
             },
             {
-              "kind": "前日安値・5日安値",
-              "price": 5029.0,
-              "dist": -252.0,
+              "kind": "キリ",
+              "price": 5400.0,
+              "dist": -198.0,
               "side": "down"
             },
             {
-              "kind": "キリ（大）",
-              "price": 5000.0,
-              "dist": -281.0,
+              "kind": "前日安値",
+              "price": 5375.0,
+              "dist": -223.0,
               "side": "down"
             }
           ]
         },
-        "prev_close": 5281.0,
+        "prev_close": 5598.0,
         "level_evidence": "検証（売買代金上位20銘柄・5分足60日・9時台）：どの水準も止まりやすさは差なし。比較用のただの値段で止まった割合は 42%。止まる場所というより、損切り・利確の位置を決めるときの目安として使う"
       },
       "notes": [
         {
-          "text": "25日線乖離 +0.6%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
+          "text": "25日線乖離 +6.5%・月足 陰線2本連続（検証：乖離・月足とその日の寄り後の向きは関係なし）",
           "level": "muted"
         },
         {
