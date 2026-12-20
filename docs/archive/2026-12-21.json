@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-21T06:40:38.364102+09:00",
+    "timestamp": "2026-12-21T08:32:15.639358+09:00",
     "nikkei": {
       "prev_close": 60482.3515625,
       "change_pct": 1.1986599291010425,
@@ -10,7 +10,7 @@
       "month_is_positive": true
     },
     "nikkei_futures": {
-      "price": 61550.0
+      "price": 61570.0
     },
     "etf_1570": {
       "prev_close": 56300.0
@@ -40,12 +40,12 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 161.49600219726562,
-      "usdjpy_change_pct": -0.3996416804430636,
-      "gold_price": 3677.89990234375,
-      "gold_change_pct": -1.5182400747026148,
-      "oil_price": 80.69000244140625,
-      "oil_change_pct": -1.006011131558704
+      "usdjpy_price": 161.73599243164062,
+      "usdjpy_change_pct": 0.15541673965555614,
+      "gold_price": 3683.60009765625,
+      "gold_change_pct": 0.15498505842608257,
+      "oil_price": 81.05999755859375,
+      "oil_change_pct": -0.2338491586538427
     },
     "us_sector_changes": {
       "ADBE": 1.3040254035288301,
@@ -96,29 +96,29 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 161.49600219726562,
-        "change_pct": -0.3996416804430636,
-        "direction": "down",
-        "interpretation": "円高傾向 → 輸出株にやや逆風"
+        "current": 161.73599243164062,
+        "change_pct": 0.15541673965555614,
+        "direction": "flat",
+        "interpretation": "変動なし"
       },
       {
         "name": "ゴールド",
         "symbol": "XAU/USD",
-        "current": 3677.89990234375,
-        "change_pct": -1.5182400747026148,
-        "direction": "down",
-        "interpretation": "ゴールド下落 → リスクオン転換の可能性"
+        "current": 3683.60009765625,
+        "change_pct": 0.15498505842608257,
+        "direction": "flat",
+        "interpretation": "変動なし"
       },
       {
         "name": "WTI原油",
         "symbol": "CL",
-        "current": 80.69000244140625,
-        "change_pct": -1.006011131558704,
-        "direction": "down",
-        "interpretation": "原油下落 → エネルギー株に逆風"
+        "current": 81.05999755859375,
+        "change_pct": -0.2338491586538427,
+        "direction": "flat",
+        "interpretation": "変動なし"
       }
     ],
-    "combined_note": "✅ ゴールド & 原油の同時下落 → リスクオン転換の可能性。"
+    "combined_note": null
   },
   "direction": {
     "verdict": "buy_bias",
@@ -142,22 +142,22 @@
       }
     ],
     "us_consensus_direction": "bullish",
-    "futures_diff": 1067.6484375,
+    "futures_diff": 1087.6484375,
     "futures_aligned": true,
     "reasons": [
       "米指数が揃って上げ（ナスダック, ダウ）",
-      "日経先物が米に追随（現対+1068円）",
+      "日経先物が米に追随（現対+1088円）",
       "→ 米日連動の上昇相場として買い目線"
     ]
   },
   "direction_v2_reference": {
-    "verdict": "hands_off",
+    "verdict": "buy_bias",
     "us_direction": "bullish",
-    "usdjpy_direction": "bearish",
+    "usdjpy_direction": "neutral",
     "agreement_count": 4,
     "agreement_direction": "bullish",
     "sp500_change_pct": 1.4552702532805384,
-    "usdjpy_change_pct": -0.3996416804430636,
+    "usdjpy_change_pct": 0.15541673965555614,
     "evidence": "検証（2022-12-28〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 57%（手出し無用が 71% に増える）"
   },
   "kiriban": {
@@ -173,13 +173,13 @@
       }
     },
     "sayatori_signal": {
-      "futures_price": 61550.0,
+      "futures_price": 61570.0,
       "spot_price": 60482.3515625,
-      "diff": 1067.6484375,
-      "abs_diff": 1067.6484375,
+      "diff": 1087.6484375,
+      "abs_diff": 1087.6484375,
       "direction": "short",
       "threshold": 1000,
-      "rationale": "現対+1,068円。先物が現物より1,068円高い。鞘が閉じる方向（先物売り）を朝一で狙う。"
+      "rationale": "現対+1,088円。先物が現物より1,088円高い。鞘が閉じる方向（先物売り）を朝一で狙う。"
     },
     "round_number_levels": {
       "current_price": 60482.3515625,
@@ -381,7 +381,7 @@
       "verdict": "buy_bias",
       "verdict_label": "買いポジ主体",
       "confidence": "high",
-      "futures_diff": 1067.6484375,
+      "futures_diff": 1087.6484375,
       "nasdaq_pct": 1.916447814835509,
       "dow_pct": 1.2268600311550637,
       "sox_pct": 0.14125579616419692,
