@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-29",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": 176.0703125,
-    "nasdaq_pct": -0.917442115102729,
-    "dow_pct": -0.6697252747128513,
-    "sox_pct": -1.6077796750539441,
-    "warnings": []
-  },
-  {
     "date": "2026-09-30",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -724,6 +713,17 @@
     "nasdaq_pct": 0.5187342635984082,
     "dow_pct": 0.4542630448648888,
     "sox_pct": -0.6748202618699239,
+    "warnings": []
+  },
+  {
+    "date": "2026-12-23",
+    "verdict": "sell_bias",
+    "verdict_label": "売りポジ主体",
+    "confidence": "high",
+    "futures_diff": -473.76171875,
+    "nasdaq_pct": -1.0844457740809887,
+    "dow_pct": -0.03734482015342877,
+    "sox_pct": -4.572414787481671,
     "warnings": []
   }
 ]
