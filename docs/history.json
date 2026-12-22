@@ -720,7 +720,7 @@
     "verdict": "sell_bias",
     "verdict_label": "売りポジ主体",
     "confidence": "high",
-    "futures_diff": -473.76171875,
+    "futures_diff": -413.76171875,
     "nasdaq_pct": -1.0844457740809887,
     "dow_pct": -0.03734482015342877,
     "sox_pct": -4.572414787481671,

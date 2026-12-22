@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-23T06:40:34.409351+09:00",
+    "timestamp": "2026-12-23T08:00:05.526408+09:00",
     "nikkei": {
       "prev_close": 61438.76171875,
       "change_pct": 1.581304515353854,
@@ -10,7 +10,7 @@
       "month_is_positive": true
     },
     "nikkei_futures": {
-      "price": 60965.0
+      "price": 61025.0
     },
     "etf_1570": {
       "prev_close": NaN
@@ -40,10 +40,10 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 161.66799926757812,
-      "usdjpy_change_pct": -0.011126230243507784,
-      "gold_price": 3615.10009765625,
-      "gold_change_pct": -0.5720675828862154,
+      "usdjpy_price": 161.61900329589844,
+      "usdjpy_change_pct": -0.044523794986328635,
+      "gold_price": 3615.800048828125,
+      "gold_change_pct": -0.5528164706258387,
       "oil_price": 84.5199966430664,
       "oil_change_pct": 3.1486381801185015
     },
@@ -96,16 +96,16 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 161.66799926757812,
-        "change_pct": -0.011126230243507784,
+        "current": 161.61900329589844,
+        "change_pct": -0.044523794986328635,
         "direction": "flat",
         "interpretation": "変動なし"
       },
       {
         "name": "ゴールド",
         "symbol": "XAU/USD",
-        "current": 3615.10009765625,
-        "change_pct": -0.5720675828862154,
+        "current": 3615.800048828125,
+        "change_pct": -0.5528164706258387,
         "direction": "down",
         "interpretation": "ゴールド小幅下落"
       },
@@ -142,11 +142,11 @@
       }
     ],
     "us_consensus_direction": "bearish",
-    "futures_diff": -473.76171875,
+    "futures_diff": -413.76171875,
     "futures_aligned": true,
     "reasons": [
       "米指数が揃って下げ（ナスダック, SOX）",
-      "日経先物が米に追随（現対-474円）",
+      "日経先物が米に追随（現対-414円）",
       "→ 米日連動の下落相場として売り目線"
     ]
   },
@@ -157,7 +157,7 @@
     "agreement_count": 4,
     "agreement_direction": "bearish",
     "sp500_change_pct": -0.4230460538379943,
-    "usdjpy_change_pct": -0.011126230243507784,
+    "usdjpy_change_pct": -0.044523794986328635,
     "evidence": "検証（2022-12-28〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 57%（手出し無用が 71% に増える）"
   },
   "kiriban": {
@@ -173,13 +173,13 @@
       }
     },
     "sayatori_signal": {
-      "futures_price": 60965.0,
+      "futures_price": 61025.0,
       "spot_price": 61438.76171875,
-      "diff": -473.76171875,
-      "abs_diff": 473.76171875,
+      "diff": -413.76171875,
+      "abs_diff": 413.76171875,
       "direction": "neutral",
       "threshold": 1000,
-      "rationale": "現対-474円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
+      "rationale": "現対-414円（しきい値±1,000円未満）。鞘取り不要。ハイボラ時のみ機能する戦略のため様子見。"
     },
     "round_number_levels": {
       "current_price": 61438.76171875,
@@ -381,7 +381,7 @@
       "verdict": "sell_bias",
       "verdict_label": "売りポジ主体",
       "confidence": "high",
-      "futures_diff": -473.76171875,
+      "futures_diff": -413.76171875,
       "nasdaq_pct": -1.0844457740809887,
       "dow_pct": -0.03734482015342877,
       "sox_pct": -4.572414787481671,
