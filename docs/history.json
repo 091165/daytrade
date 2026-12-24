@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": 404.953125,
-    "nasdaq_pct": 0.2370568076301316,
-    "dow_pct": -0.8644046135659278,
-    "sox_pct": -0.004245197668462097,
-    "warnings": [
-      "🆕 月初営業日 = 月間トレンド形成に注目"
-    ]
-  },
-  {
     "date": "2026-10-02",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -723,5 +710,18 @@
     "dow_pct": 0.6157306642310845,
     "sox_pct": -2.9070364614049993,
     "warnings": []
+  },
+  {
+    "date": "2026-12-25",
+    "verdict": "buy_bias",
+    "verdict_label": "買いポジ主体",
+    "confidence": "medium",
+    "futures_diff": 843.37109375,
+    "nasdaq_pct": 0.6320256502857502,
+    "dow_pct": 0.8635363422288211,
+    "sox_pct": -0.8952719817387544,
+    "warnings": [
+      "📅 金曜 × 週足陽線 = 手仕舞い売り警戒"
+    ]
   }
 ]
