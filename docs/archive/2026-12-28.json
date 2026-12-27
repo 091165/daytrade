@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "reconstructed": false,
   "market": {
-    "timestamp": "2026-12-28T06:40:44.204125+09:00",
+    "timestamp": "2026-12-28T07:11:35.922388+09:00",
     "nikkei": {
       "prev_close": 60245.0390625,
       "change_pct": -0.610986019691262,
@@ -40,8 +40,8 @@
       }
     },
     "fx_commodities": {
-      "usdjpy_price": 161.8,
-      "usdjpy_change_pct": 0.12376304230481416,
+      "usdjpy_price": 161.84300231933594,
+      "usdjpy_change_pct": 0.021010315140590485,
       "gold_price": 3651.5,
       "gold_change_pct": 0.9091886767222279,
       "oil_price": 80.62999725341797,
@@ -113,8 +113,8 @@
       {
         "name": "ドル円",
         "symbol": "USD/JPY",
-        "current": 161.8,
-        "change_pct": 0.12376304230481416,
+        "current": 161.84300231933594,
+        "change_pct": 0.021010315140590485,
         "direction": "flat",
         "interpretation": "変動なし"
       },
@@ -174,7 +174,7 @@
     "agreement_count": 4,
     "agreement_direction": "bullish",
     "sp500_change_pct": 0.7114001711992834,
-    "usdjpy_change_pct": 0.12376304230481416,
+    "usdjpy_change_pct": 0.021010315140590485,
     "evidence": "検証（2023-01-04〜）：今の判定 的中 60% ／ ドル円・S&P500 入り 57%（手出し無用が 71% に増える）"
   },
   "kiriban": {
