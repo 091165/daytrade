@@ -274,7 +274,7 @@ section > h2.section-title {
   <header>
     <h1>📊 Daytrade Signal Board</h1>
     <div class="header-right">
-      <div class="timestamp">Updated: 2026-12-25 07:49 JST</div>
+      <div class="timestamp">Updated: 2026-12-28 06:40 JST</div>
       <a href="./backtest_report.html" class="report-link">🧪 バックテスト検証レポート →</a>
       <a href="../daytrade-journal/review.html" class="report-link">✅ ルール遵守の振り返り →</a>
     </div>
@@ -286,12 +286,12 @@ section > h2.section-title {
     <section>
       <div class="rules-banner tone-caution">
         <div class="rules-kicker">今日のマイルール</div>
-        <div class="rules-headline">📈 米国株は上げ（寄り前の判定・参考）。向きは 9:10 に決める</div>
-        <div class="rules-subline">寄り前の判定は日経平均には少し効くが、承認・試用銘柄の寄り後の向きはほぼ五分（検証）。向きは 09:10 に、最初の10分を見て決める。</div>
+        <div class="rules-headline">⏸️ 方向なしの日：承認銘柄だけ、小さく</div>
+        <div class="rules-subline">指数の方向が読めない日。やるなら最小単位で、取れたらすぐ終える。</div>
         <div class="rules-cols">
           <div class="rules-col day">
             <h3>今日のタイプのルール</h3>
-            <ul><li>上げやすい地合いでも、寄りから下げている銘柄を買いで拾わない</li><li>逆行したら即損切り（-3,000〜5,000円）。粘らない</li></ul>
+            <ul><li>フジクラ(5803)・SBG(9984) だけ。1回取れたら終える</li><li>逆行したら即損切り（-3,000〜5,000円）。粘らない</li><li>判定の確度が低い日。迷ったら見送り</li></ul>
           </div>
           <div class="rules-col">
             <h3>毎日のルール</h3>
@@ -307,10 +307,17 @@ section > h2.section-title {
       <div class="warnings-wrap">
         
         <div class="warning-item" style="border-left-color: var(--short); background: rgba(239, 68, 68, 0.08);">
-          <div style="font-size: 15px; margin-bottom: 4px; color: var(--short); font-weight: 600;">📅 金曜 × 週足陽線 = 手仕舞い売り警戒</div>
-          <div class="warning-message">今週の日経は陽線。金曜のロングカバーで後場は売りに振れやすい。今朝の現対は今の向きと同じ。記事では「反転が強まる」とされるが、過去はそのまま続いた日のほうが多い。</div>
-          <div class="warning-action">→ 午前に買いポジを持ってる場合、前場のうちに一部利確を検討。デイトレは「前場上げ→後場下げ」のアノマリーを意識。</div>
-          <div class="warning-evidence">検証（時間外も同じ向きの日・157回）：寄り→引けで今の向きと逆に動いた日 43%・平均 -0.41%</div>
+          <div style="font-size: 15px; margin-bottom: 4px; color: var(--short); font-weight: 600;">🇺🇸 米国休場明け = 連動の材料なし</div>
+          <div class="warning-message">前日（12/25）の米国市場は休場。表示している米国の騰落は休場前の日のもの。</div>
+          <div class="warning-action">→ 今日の方針は「初心者手出し無用」。米国の動きを手がかりにしない。</div>
+          
+        </div>
+        
+        <div class="warning-item" style="border-left-color: var(--accent); background: rgba(251, 191, 36, 0.08);">
+          <div style="font-size: 15px; margin-bottom: 4px; color: var(--accent); font-weight: 600;">💴 権利付き最終日（12月）</div>
+          <div class="warning-message">配当・優待の権利を取る買いが入りやすい日。記事では「曜日に関係なく買いの順張りが基本」。</div>
+          <div class="warning-action">→ 今日のマイルールの向きが優先。売りで入るなら持ち越さない（逆日歩・配当落ち調整金がかかる）。</div>
+          <div class="warning-evidence">検証（参考・15回しかない）：日経が寄り→引けで上げた日 80%・平均 +0.26%</div>
         </div>
         
       </div>
@@ -324,11 +331,11 @@ section > h2.section-title {
         本日の日経デイトレ方針
       </h2>
       
-    <div style="background: rgba(16, 185, 129, 0.15); color: var(--long); padding: 16px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 12px;">
-      <div style="font-size: 32px;">📈</div>
+    <div style="background: rgba(107, 114, 128, 0.15); color: var(--neutral); padding: 16px 20px; border-radius: 12px; display: inline-flex; align-items: center; gap: 12px;">
+      <div style="font-size: 32px;">⏸️</div>
       <div>
-        <div style="font-size: 24px; font-weight: 700;">買いポジ主体</div>
-        <div style="font-size: 12px; opacity: 0.8; margin-top: 2px;">確度:中</div>
+        <div style="font-size: 24px; font-weight: 700;">初心者手出し無用</div>
+        <div style="font-size: 12px; opacity: 0.8; margin-top: 2px;">確度:低</div>
       </div>
     </div>
     
@@ -357,17 +364,17 @@ section > h2.section-title {
         </div>
         <div class="direction-meta-item">
           <div class="direction-meta-label">日経先物 現対</div>
-          <div class="futures-value" style="color: var(--long);">+843円</div>
+          <div class="futures-value" style="color: var(--long);">+665円</div>
           <div class="sub" style="font-size: 12px;">
-            先物: ¥61,040 / 現物終値: ¥60,197
+            先物: ¥60,910 / 現物終値: ¥60,245
           </div>
         </div>
       </div>
 
       <div class="reasons-list">
-        <ul><li>米指数が揃って上げ（ナスダック, ダウ）</li><li>日経先物が米に追随（現対+843円）</li><li>→ 米日連動の上昇相場として買い目線</li></ul>
+        <ul><li>米指数が揃って上げ（ナスダック, ダウ）</li><li>日経先物が米に追随（現対+665円）</li><li>→ 前日の米国は休場。米国の騰落は休場前の日のもので、連動の材料にならない</li></ul>
       </div>
-      <div class="v2-ref">参考（判定には使わない）：S&amp;P500 +0.71%・ドル円 +0.21%（小動き）・6材料中 4つが上向き<div class="v2-ev">検証（2022-12-28〜）：今の判定 的中 59% ／ ドル円・S&P500 入り 57%（手出し無用が 71% に増える）</div></div>
+      <div class="v2-ref">参考（判定には使わない）：S&amp;P500 +0.71%・ドル円 +0.12%（小動き）・6材料中 4つが上向き<div class="v2-ev">検証（2023-01-04〜）：今の判定 的中 60% ／ ドル円・S&P500 入り 57%（手出し無用が 71% に増える）</div></div>
 
       <div class="time-nodes-note">
         💡 <b>時間節目</b>: 9:40・10:00（前場トレ転）／12:30（後場寄り）／14:00・14:30（後場トレ転）
@@ -391,8 +398,8 @@ section > h2.section-title {
           <div class="focus-chips"><span class="focus-chip">GLW <span style="color: var(--short);">-1.8%</span></span><span class="focus-chip">COHR <span style="color: var(--short);">-1.7%</span></span><span class="focus-chip">LITE <span style="color: var(--short);">-1.8%</span></span><span class="focus-chip">VRT <span style="color: var(--short);">-0.8%</span></span></div>
           <div class="focus-line"><span class="lbl">寄り（窓）</span>寄りは安く始まりやすい（窓の連動：検証済み r=+0.67）</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後の方向は読めない（r=+0.06）。寄り値で飛びつかない</div>
-          <div class="focus-conflict">⚠️ 指数の判定と逆向き（参考。向きは 9:10 に、この銘柄の最初の10分を見て決める）</div>
-          <div class="focus-plan"><span class="stop">損切り -2,200円</span>　<span class="take">利確 +3,300円</span><span class="muted">（22円幅 / 33円幅・9時台の目安 約68円）</span></div><div class="focus-range-sub">いちばん近い目安：上 2,400（キリ） ／ 下 2,358（25日線・前日安値）</div><div class="focus-range-sub">次の決算：02/09</div>
+          
+          <div class="focus-plan"><span class="stop">損切り -2,100円</span>　<span class="take">利確 +3,200円</span><span class="muted">（21円幅 / 32円幅・9時台の目安 約64円）</span></div><div class="focus-range-sub">いちばん近い目安：上 2,349（25日線） ／ 下 2,314（前日安値・5日安値）</div><div class="focus-range-sub">次の決算：02/09</div>
           <a class="focus-more" href="stock/5803.html">📈 図と作戦を見る（フジクラのページ）→</a>
         </div>
         
@@ -407,7 +414,7 @@ section > h2.section-title {
           <div class="focus-line"><span class="lbl">寄り（窓）</span>米関連株は小動き。寄りの方向感なし</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後も手がかりなし</div>
           
-          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約177円）</span></div><div class="focus-range-sub">いちばん近い目安：上 4,550（前日高値） ／ 下 4,500（キリ（大））</div><div class="focus-range-sub">次の決算：02/11</div>
+          <div class="focus-plan"><span class="stop">損切り -5,000円</span>　<span class="take">利確 +7,500円</span><span class="muted">（50円幅 / 75円幅・9時台の目安 約166円）</span></div><div class="focus-range-sub">いちばん近い目安：上 4,500（キリ（大）） ／ 下 4,400（キリ）</div><div class="focus-range-sub">次の決算：02/11</div>
           <a class="focus-more" href="stock/9984.html">📈 図と作戦を見る（ソフトバンクGのページ）→</a>
         </div>
         
@@ -422,7 +429,7 @@ section > h2.section-title {
           <div class="focus-line"><span class="lbl">寄り（窓）</span>米関連株は小動き。寄りの方向感なし</div>
           <div class="focus-line"><span class="lbl">寄り後（〜引け）</span>寄り後も手がかりなし</div>
           
-          <div class="focus-plan"><span class="stop">損切り -4,500円</span>　<span class="take">利確 +6,800円</span><span class="muted">（45円幅 / 68円幅・9時台の目安 約135円）</span></div><div class="focus-range-sub">いちばん近い目安：上 5,340（25日線） ／ 下 5,300（キリ）</div><div class="focus-range-sub">次の決算：02/02</div>
+          <div class="focus-plan"><span class="stop">損切り -4,200円</span>　<span class="take">利確 +6,300円</span><span class="muted">（42円幅 / 63円幅・9時台の目安 約128円）</span></div><div class="focus-range-sub">いちばん近い目安：上 5,300（キリ） ／ 下 5,200（キリ）</div><div class="focus-range-sub">次の決算：02/02</div>
           <a class="focus-more" href="stock/6981.html">📈 図と作戦を見る（村田製作所のページ）→</a>
         </div>
         
@@ -441,8 +448,8 @@ section > h2.section-title {
             <span class="fx-symbol">USD/JPY</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">161.95</span>
-            <span class="fx-change" style="color: var(--muted);">━ +0.21%</span>
+            <span class="fx-price">161.80</span>
+            <span class="fx-change" style="color: var(--muted);">━ +0.12%</span>
           </div>
           <div class="fx-interpretation">変動なし</div>
         </div>
@@ -453,8 +460,8 @@ section > h2.section-title {
             <span class="fx-symbol">XAU/USD</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">$3,646.7</span>
-            <span class="fx-change" style="color: var(--long);">▲ +0.78%</span>
+            <span class="fx-price">$3,651.5</span>
+            <span class="fx-change" style="color: var(--long);">▲ +0.91%</span>
           </div>
           <div class="fx-interpretation">ゴールド小幅上昇</div>
         </div>
@@ -465,8 +472,8 @@ section > h2.section-title {
             <span class="fx-symbol">CL</span>
           </div>
           <div class="fx-price-row">
-            <span class="fx-price">$80.93</span>
-            <span class="fx-change" style="color: var(--short);">▼ -0.44%</span>
+            <span class="fx-price">$80.63</span>
+            <span class="fx-change" style="color: var(--short);">▼ -0.81%</span>
           </div>
           <div class="fx-interpretation">原油小幅下落</div>
         </div>
@@ -477,6 +484,29 @@ section > h2.section-title {
     
 
   
+    <section>
+      <h2 class="section-title">💡 個別銘柄の方向感（指数手出し無用日）</h2>
+      <div class="picks-grid">
+        
+        <div class="pick-card pick-bullish">
+          <div class="pick-header">
+            <div class="pick-title">
+              ▲ <b>SaaS・ソフトウェア</b>
+            </div>
+            <span class="pick-badge pick-badge-bullish">買い候補</span>
+          </div>
+          <ul class="pick-stocks"></ul>
+          <div class="pick-rationale">米セールスフォース・MSFT等が平均+1.99%。バックテストで連動が確認されたセクター。指数全体は方向性不明でも、このセクターは買い目線で考えやすい。</div>
+        </div>
+        
+      </div>
+      <div class="picks-disclaimer">
+        ⚠️ これは推奨ではなく、過去の連動データに基づく <b>該当銘柄の参考表示</b> です。
+        個別銘柄の決算・材料・需給は別途確認してください。指数全体は方向感がない日のため、
+        ポジションサイズは控えめにし、損切りラインを明確に。
+      </div>
+    </section>
+    
 
   
     <section>
@@ -528,7 +558,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▼ <b>半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.44">✓ 検証済</span>
+          ▼ <b>半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.48">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-bearish">
           -0.95%
@@ -549,7 +579,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>軍需・防衛</b> <span class="vbadge vbadge-weak" title="実測r=+0.27">△ 弱連動</span>
+          ▲ <b>軍需・防衛</b> <span class="vbadge vbadge-weak" title="実測r=+0.32">△ 弱連動</span>
         </div>
         <div class="sector-avg dir-bullish">
           +0.81%
@@ -570,7 +600,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>生活防衛（配当王）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.26">✓ 検証済</span>
+          ▲ <b>生活防衛（配当王）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.28">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-bullish">
           +0.65%
@@ -591,7 +621,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>エネルギー（原油）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.44">✓ 検証済</span>
+          ▲ <b>エネルギー（原油）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.45">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-bullish">
           +0.62%
@@ -612,7 +642,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ━ <b>ストレージ半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.44">✓ 検証済</span>
+          ━ <b>ストレージ半導体</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.49">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-neutral">
           -0.49%
@@ -633,7 +663,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ━ <b>建機</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.43">✓ 検証済</span>
+          ━ <b>建機</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.45">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-neutral">
           +0.45%
@@ -654,7 +684,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ━ <b>電線（CAT連動系）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.36">✓ 検証済</span>
+          ━ <b>電線（CAT連動系）</b> <span class="vbadge vbadge-confirmed" title="実測r=+0.39">✓ 検証済</span>
         </div>
         <div class="sector-avg dir-neutral">
           +0.45%
@@ -681,7 +711,7 @@ section > h2.section-title {
     <div class="sector-card">
       <div class="sector-header">
         <div class="sector-title">
-          ▲ <b>海運・物流</b> <span class="vbadge vbadge-contradicted" title="実測r=-0.06">✗ 連動低</span>
+          ▲ <b>海運・物流</b> <span class="vbadge vbadge-contradicted" title="実測r=-0.04">✗ 連動低</span>
         </div>
         <div class="sector-avg dir-bullish">
           +0.84%
@@ -729,6 +759,16 @@ section > h2.section-title {
         </thead>
         <tbody>
         <tr>
+          <td>12/28(月)</td>
+          <td><span class="hist-badge hist-handsoff">⏸️ 初心者手出し無用</span></td>
+          <td class="num"><span style="color: var(--muted);">低</span></td>
+          <td class="num">+0.63%</td>
+          <td class="num">+0.86%</td>
+          <td class="num">-0.90%</td>
+          <td class="num">+665</td>
+        </tr>
+        
+        <tr>
           <td>12/25(金)</td>
           <td><span class="hist-badge hist-buy">📈 買いポジ主体</span></td>
           <td class="num"><span style="color: var(--muted);">中</span></td>
@@ -766,16 +806,6 @@ section > h2.section-title {
           <td class="num">+0.45%</td>
           <td class="num">-0.67%</td>
           <td class="num">+1,118</td>
-        </tr>
-        
-        <tr>
-          <td>12/21(月)</td>
-          <td><span class="hist-badge hist-buy">📈 買いポジ主体</span></td>
-          <td class="num"><span style="color: var(--muted);">高</span></td>
-          <td class="num">+1.92%</td>
-          <td class="num">+1.23%</td>
-          <td class="num">+0.14%</td>
-          <td class="num">+1,088</td>
         </tr>
         </tbody>
       </table>
