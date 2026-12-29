@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-05",
-    "verdict": "buy_bias",
-    "verdict_label": "買いポジ主体",
-    "confidence": "high",
-    "futures_diff": 258.78125,
-    "nasdaq_pct": 1.188093638882659,
-    "dow_pct": 0.4916930392793839,
-    "sox_pct": 2.3982377572297153,
-    "warnings": []
-  },
-  {
     "date": "2026-10-06",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -723,6 +712,19 @@
     "warnings": [
       "🇺🇸 米国休場明け = 連動の材料なし",
       "💴 権利付き最終日（12月）"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "verdict": "hands_off",
+    "verdict_label": "初心者手出し無用",
+    "confidence": "low",
+    "futures_diff": 181.69140625,
+    "nasdaq_pct": -0.38320941334405445,
+    "dow_pct": -0.11323214630489797,
+    "sox_pct": 0.8398041592897698,
+    "warnings": [
+      "💴 権利落ち日（12月）"
     ]
   }
 ]
