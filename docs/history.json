@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-08",
-    "verdict": "hands_off",
-    "verdict_label": "初心者手出し無用",
-    "confidence": "low",
-    "futures_diff": 131.03125,
-    "nasdaq_pct": -0.2213700116027839,
-    "dow_pct": -0.6626585130780294,
-    "sox_pct": -1.1474728423571112,
-    "warnings": []
-  },
-  {
     "date": "2026-10-09",
     "verdict": "hands_off",
     "verdict_label": "初心者手出し無用",
@@ -728,5 +717,19 @@
     "dow_pct": -0.9779416927871987,
     "sox_pct": -1.4888655878475987,
     "warnings": []
+  },
+  {
+    "date": "2027-01-01",
+    "verdict": "sell_bias",
+    "verdict_label": "売りポジ主体",
+    "confidence": "high",
+    "futures_diff": -820.4609375,
+    "nasdaq_pct": -0.9569513274238384,
+    "dow_pct": -0.8841238231508397,
+    "sox_pct": -1.595439185886982,
+    "warnings": [
+      "📅 金曜 × 週足陽線 = 手仕舞い売り警戒",
+      "🇺🇸 今夜は米国の雇用統計"
+    ]
   }
 ]
